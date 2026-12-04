@@ -1,7 +1,14 @@
-# RFC 9116 Security Disclosure Policy for TÔN MINH QUÂN (tmqahihi)
-# Replace placeholder email & portfolio URL in profile.config.json
-Contact: mailto:your-email@example.com
-Canonical: https://github.com/tmqahihi/tmqahihi/blob/main/.well-known/security.txt
-Policy: https://tmqahihi.github.io/
-Preferred-Languages: vi, en
-Expires: 2027-12-04T23:59:59.000Z
+# ════════════════════════════════════════════════════════════════
+# RFC 9116 Vulnerability Disclosure Policy & Security Contact
+# Identity : TÔN MINH QUÂN (alias tmqahihi)
+# Scope    : https://github.com/tmqahihi · https://TonMinhQuan.software
+# ════════════════════════════════════════════════════════════════
+
+Contact: mailto:anhtunguyen.sec@proton.me
+Expires: 2028-12-31T23:59:59.000Z
+Encryption: https://github.com/tmqahihi.gpg
+Preferred-Languages: en, vi
+Canonical: https://raw.githubusercontent.com/tmqahihi/tmqahihi/main/.well-known/security.txt
+Policy: https://TonMinhQuan.software/
+Acknowledgments: https://github.com/tmqahihi
+Hiring: https://linkedin.com/in/tmqahihi

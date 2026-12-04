@@ -1,55 +1,86 @@
-name: Generate Cyberdeck Contribution Snake
-
+name: Generate Ultra Snake Animation
 on:
   schedule:
-    - cron: "30 */12 * * *"
+    - cron: "0 */6 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
     paths:
-      - ".github/workflows/snake.yml"
+      - .github/workflows/snake.yml
+      - profile.config.json
 
 permissions:
   contents: write
-
 jobs:
-  generate-snake:
+  generate:
     runs-on: ubuntu-latest
+    if: github.event_name == 'schedule' || (github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch)
+    concurrency:
+      group: profile-snake-${{ github.ref }}
+      cancel-in-progress: false
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Generate Contribution Snake SVG
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - name: Read account
+        id: account
+        shell: python
+        run: |
+          import json, os, re
+          from pathlib import Path
+          login = json.loads(Path('profile.config.json').read_text(encoding='utf-8'))['username']
+          if not re.fullmatch(r'[A-Za-z0-9-]{1,39}', login):
+              raise ValueError('Invalid GitHub username')
+          with open(os.environ['GITHUB_OUTPUT'], 'a') as output:
+              print(f'login={login}', file=output)
+      - name: Render the public contribution calendar
         uses: Platane/snk/svg-only@v3
         with:
-          github_user_name: tmqahihi
+          github_user_name: ${{ steps.account.outputs.login }}
           outputs: |
-            assets/snake.svg?palette=github-dark&color_snake=%2322d3ee&color_dots=%23161b22,%233a1230,%237d1f63,%23c23a9b,%23ff5cf2
-
-      - name: Refine Cyberdeck Snake Viewport & Clean Markers
+            dist/github-snake.svg?color_snake=%236f549d&color_dots=%23ebe7f0,%23ded5ed,%23c4b1df,%23947bb9,%236c538e
+            dist/github-snake-dark.svg?color_snake=%23ff945c&color_dots=%23252331,%23483e61,%237a65a0,%23b19bcf,%23ddcbe8
+      - name: Add accessible names and sync the README asset
+        shell: python
         run: |
-          python3 - <<'PY'
-          import re
           from pathlib import Path
-
-          p = Path("assets/snake.svg")
-          if p.exists():
-              svg = p.read_text(encoding="utf-8")
-              svg = re.sub(r'viewBox="[^"]+"', 'viewBox="-16 -32 880 160"', svg, count=1)
-              if ".u{display:none;}" not in svg and "</style>" in svg:
-                  svg = svg.replace("</style>", ".u{display:none;}</style>", 1)
-              p.write_text(svg, encoding="utf-8")
-          PY
-
-      - name: Commit & Push Contribution Snake
+          import shutil
+          import xml.etree.ElementTree as ET
+          ns = 'http://www.w3.org/2000/svg'
+          ET.register_namespace('', ns)
+          ET.register_namespace('xlink', 'http://www.w3.org/1999/xlink')
+          for p in [Path('dist/github-snake.svg'), Path('dist/github-snake-dark.svg')]:
+              tree = ET.parse(p)
+              root = tree.getroot()
+              if root.tag != f'{{{ns}}}svg' or not root.get('viewBox'):
+                  raise ValueError(f'Invalid snake SVG at {p}')
+              label = root.find(f'{{{ns}}}title')
+              if label is None:
+                  label = ET.Element(f'{{{ns}}}title')
+                  root.insert(0, label)
+              label.text = 'Lịch đóng góp trên GitHub'
+              root.set('role', 'img')
+              root.set('aria-label', label.text)
+              tree.write(p, encoding='utf-8')
+          shutil.copyfile('dist/github-snake-dark.svg', 'assets/snake.svg')
+      - name: Commit the contribution graph
         run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
           git add assets/snake.svg
           if ! git diff --cached --quiet; then
-            git commit -m "chore(snake): refresh Cyberdeck contribution graph"
-            git push
-          else
-            echo "No snake changes to commit."
+            git commit -m 'Refresh contribution calendar'
+            for attempt in 1 2 3; do
+              git pull --rebase origin "$GITHUB_REF_NAME"
+              if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then exit 0; fi
+              sleep "$attempt"
+            done
+            exit 1
           fi
+      - name: Publish the existing output-branch URLs
+        uses: crazy-max/ghaction-github-pages@v3.1.0
+        with:
+          target_branch: output
+          build_dir: dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}

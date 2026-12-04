@@ -1,45 +1,55 @@
 name: Sync Sovereign Cyberdeck Profile
-
 on:
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "18 */12 * * *"
   workflow_dispatch:
   push:
-    branches:
-      - main
     paths:
-      - "profile.config.json"
-      - ".github/scripts/generate_cards.py"
+      - profile.config.json
+      - generate_cards.py
+      - profile_art.py
+      - .github/workflows/update-cards.yml
 
 permissions:
   contents: write
-
 jobs:
-  sync-cards:
+  render:
     runs-on: ubuntu-latest
+    if: github.event_name == 'schedule' || (github.ref_type == 'branch' && github.ref_name == github.event.repository.default_branch)
+    concurrency:
+      group: profile-cards-${{ github.ref }}
+      cancel-in-progress: false
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
-      - name: Set up Python
-        uses: actions/setup-python@v5
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-
-      - name: Regenerate Cyberdeck SVGs & Sync Profile
+      - name: Render profile and fetch public metrics
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          TRIGGER: ${{ github.event_name }}
         run: |
-          python3 .github/scripts/generate_cards.py --sync-all
-
-      - name: Commit & Push Updated Profile Assets
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets/header.svg assets/telemetry.svg assets/featured.svg README.md .well-known/security.txt
-          if ! git diff --cached --quiet; then
-            git commit -m "chore(telemetry): sync Sovereign Cyberdeck HUD"
-            git push
+          if [[ "$TRIGGER" == "schedule" ]]; then
+            python -B generate_cards.py --sync-stats
           else
-            echo "No profile asset changes to commit."
+            python -B generate_cards.py --sync-all
           fi
+      - name: Commit changed cards
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add README.md assets/header.svg assets/header-mobile.svg assets/telemetry.svg
+          for card in assets/featured.svg assets/animal-ai.svg; do
+            if [[ -f "$card" ]]; then git add -- "$card"; fi
+          done
+          if git diff --cached --quiet; then exit 0; fi
+          git commit -m 'Refresh profile cards'
+          for attempt in 1 2 3; do
+            git pull --rebase origin "$GITHUB_REF_NAME"
+            if git push origin "HEAD:refs/heads/$GITHUB_REF_NAME"; then exit 0; fi
+            sleep "$attempt"
+          done
+          exit 1

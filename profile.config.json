@@ -1,14 +1,6 @@
 {
   "username": "tmqahihi",
   "display_name": "TÔN MINH QUÂN",
-  "handle_spaced": "T M Q A H I H I",
-  "handle_tag": "CYBERSECURITY · SYSTEMS_ENGINEERING",
-  "status_badge": "SECURITY OPS // TMQ-CORE",
-  "clearance_line": "NODE: VN-UTC+7 · STATUS: ONLINE · ZERO-TRUST READY",
-  "subtitle": "CYBERSECURITY RESEARCHER · SYSTEMS & FULL-STACK ARCHITECTURE",
-  "tagline": "\"Hardening systems, auditing attack surfaces & crafting resilient tools.\"",
-  "footer_spec": "SOVEREIGN CYBERDECK ARCHITECTURE · TMQAHIHI SECURITY NODE · ZERO-TRUST READY © 2026",
-  "active_since": 2023,
   "skills": [
     {
       "index": "01",
@@ -20,7 +12,9 @@
         "Reverse Eng",
         "OWASP Audit",
         "Exploit Lab"
-      ]
+      ],
+      "heading_vi": "Bảo mật ứng dụng",
+      "summary_vi": "Kiểm tra API, rà soát ứng dụng web theo OWASP và tìm hiểu cách phần mềm xử lý dữ liệu."
     },
     {
       "index": "02",
@@ -32,7 +26,9 @@
         "Zero Trust",
         "Network Sec",
         "Linux Hardening"
-      ]
+      ],
+      "heading_vi": "Hệ thống & phòng thủ",
+      "summary_vi": "Phân tích log, theo dõi sự kiện mạng và cấu hình Linux."
     },
     {
       "index": "03",
@@ -44,7 +40,9 @@
         "Electron Apps",
         "PHP / Web",
         "Bash & Git Ops"
-      ]
+      ],
+      "heading_vi": "Web & tự động hóa",
+      "summary_vi": "Viết công cụ bằng Python, Flask và Node.js. Dùng Electron cho ứng dụng desktop."
     }
   ],
   "contacts": {
@@ -62,29 +60,30 @@
       "badge_value": "tmqahihi.github.io",
       "url": "https://tmqahihi.github.io",
       "logo": "githubpages",
-      "color": "10b981"
+      "color": "10b981",
+      "enabled": false
     },
     "email": {
       "label": "EMAIL",
       "badge_label": "EMAIL",
-      "badge_value": "your--email@example.com",
-      "url": "mailto:your-email@example.com",
+      "badge_value": "",
+      "url": "",
       "logo": "protonmail",
       "color": "38bdf8"
     },
     "telegram": {
       "label": "TELEGRAM",
       "badge_label": "TELEGRAM",
-      "badge_value": "@your__telegram",
-      "url": "https://t.me/your_telegram",
+      "badge_value": "",
+      "url": "",
       "logo": "telegram",
       "color": "818cf8"
     },
     "facebook": {
       "label": "FACEBOOK",
       "badge_label": "FACEBOOK",
-      "badge_value": "your.facebook",
-      "url": "https://www.facebook.com/your.facebook",
+      "badge_value": "",
+      "url": "",
       "logo": "facebook",
       "color": "f43f5e"
     }
@@ -99,7 +98,8 @@
       "accent": "#00f0ff",
       "logo": "electron",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "description_vi": "Đọc thư Outlook qua Microsoft Graph."
     },
     {
       "name": "animal-ai",
@@ -110,7 +110,8 @@
       "accent": "#10b981",
       "logo": "flask",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "description_vi": "Ứng dụng web AI xây bằng Flask."
     },
     {
       "name": "thweb",
@@ -121,7 +122,8 @@
       "accent": "#818cf8",
       "logo": "php",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "description_vi": "Bài thực hành PHP, routing và biểu mẫu."
     },
     {
       "name": "th-lap-trinh-web",
@@ -132,7 +134,8 @@
       "accent": "#a855f7",
       "logo": "php",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "description_vi": "Bài tập lập trình web phía máy chủ."
     },
     {
       "name": "bai02-website",
@@ -143,7 +146,8 @@
       "accent": "#f43f5e",
       "logo": "html5",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "description_vi": "Giao diện web responsive với HTML và CSS."
     },
     {
       "name": "ThiCK",
@@ -154,21 +158,9 @@
       "accent": "#f59e0b",
       "logo": "git",
       "stars": 0,
-      "forks": 0
+      "forks": 0,
+      "description_vi": "Đồ án tổng kết môn lập trình web."
     }
   ],
-  "fallback_stats": {
-    "public_repos": 10,
-    "contributions_year": 50,
-    "total_stars": 0,
-    "followers": 0,
-    "total_forks": 0,
-    "languages": [
-      { "name": "HTML", "percent": 34, "color": "#f43f5e" },
-      { "name": "PHP", "percent": 26, "color": "#818cf8" },
-      { "name": "JavaScript", "percent": 18, "color": "#00f0ff" },
-      { "name": "CSS", "percent": 12, "color": "#38bdf8" },
-      { "name": "Python", "percent": 10, "color": "#10b981" }
-    ]
-  }
+  "intro": "Mình xây ứng dụng web và desktop, tìm hiểu cách chúng vận hành và cách bảo vệ chúng."
 }
