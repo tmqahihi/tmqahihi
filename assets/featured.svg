@@ -1,127 +1,56 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 374" width="100%" role="img" aria-label="tmqahihi Flagship Public Repositories Showcase">
-  <defs>
-    <linearGradient id="feat-bg" x1="0" y1="0" x2="0" y2="1">
-      <stop offset="0%" stop-color="#040711"/>
-      <stop offset="100%" stop-color="#010206"/>
-    </linearGradient>
-    <linearGradient id="feat-bezel" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.82"/>
-      <stop offset="48%" stop-color="#6366f1" stop-opacity="0.6"/>
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.78"/>
-    </linearGradient>
-    <radialGradient id="feat-glow-l" cx="14%" cy="12%" r="44%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.10"/>
-      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
-    </radialGradient>
-    <radialGradient id="feat-glow-r" cx="88%" cy="88%" r="46%">
-      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.09"/>
-      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
-    </radialGradient>
-    <clipPath id="feat-card-clip">
-      <rect x="1" y="1" width="998" height="372" rx="16"/>
-    </clipPath>
-    <filter id="feat-bloom" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="1.8" result="blur"/>
-      <feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge>
-    </filter>
-  </defs>
-
-  <g clip-path="url(#feat-card-clip)">
-    <rect x="0" y="0" width="1000" height="374" fill="url(#feat-bg)"/>
-    <rect x="0" y="0" width="1000" height="374" fill="url(#feat-glow-l)"/>
-    <rect x="0" y="0" width="1000" height="374" fill="url(#feat-glow-r)"/>
-  </g>
-  <rect x="1" y="1" width="998" height="372" rx="16" fill="none" stroke="url(#feat-bezel)" stroke-width="1.3"/>
-  <rect x="7" y="7" width="986" height="360" rx="12" fill="none" stroke="#1e293b" stroke-opacity="0.45" stroke-width="0.8"/>
-
-  <!-- Header -->
-  <circle cx="34" cy="26" r="3.8" fill="#00f0ff" filter="url(#feat-bloom)"/>
-  <text x="48" y="30" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.5" font-weight="700" letter-spacing="1.6" fill="#cbd5e1">DEPLOYED ARSENAL // FLAGSHIP PUBLIC SYSTEMS</text>
-  <text x="972" y="30" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" letter-spacing="1.2" fill="#8191a7">6 FEATURED REPOSITORIES · PREVIEW</text>
-
-  <!-- 2x3 Flagship Repository Cards -->
-  <g>
-    <clipPath id="repo-clip-0"><rect x="28" y="50" width="304" height="140" rx="12"/></clipPath>
-    <rect x="28" y="50" width="304" height="140" rx="12" fill="#070d1b" stroke="#1e293b" stroke-width="1"/>
-    <rect x="28" y="50" width="304" height="3" fill="#00f0ff" clip-path="url(#repo-clip-0)"/>
-    <text x="44" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">dochotmail</text>
-    <rect x="221" y="65" width="97" height="20" rx="10" fill="rgba(0,240,255,0.13)" stroke="rgba(0,240,255,0.45)" stroke-width="0.9"/>
-    <text x="269.5" y="78.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#00f0ff">ELECTRON · WEB</text>
-    <text x="44" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="11.3" fill="#cbd5e1">Hotmail/Outlook Graph OTP reader &amp; 2FA TOTP</text>
-    <text x="44" y="128" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748b">Node.js · Express · Electron · Railway</text>
-    <line x1="44" y1="148" x2="316" y2="148" stroke="#1e293b" stroke-width="0.9"/>
-    <circle cx="49" cy="169" r="3.8" fill="#00f0ff"/>
-    <text x="59" y="172.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">JavaScript</text>
-    <text x="316" y="172.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">★ 0  ⑂ 0</text>
-  </g>
-  <g>
-    <clipPath id="repo-clip-1"><rect x="348" y="50" width="304" height="140" rx="12"/></clipPath>
-    <rect x="348" y="50" width="304" height="140" rx="12" fill="#070d1b" stroke="#1e293b" stroke-width="1"/>
-    <rect x="348" y="50" width="304" height="3" fill="#10b981" clip-path="url(#repo-clip-1)"/>
-    <text x="364" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">animal-ai</text>
-    <rect x="564" y="65" width="74" height="20" rx="10" fill="rgba(16,185,129,0.13)" stroke="rgba(16,185,129,0.45)" stroke-width="0.9"/>
-    <text x="601.0" y="78.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#10b981">AI · FLASK</text>
-    <text x="364" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="11.3" fill="#cbd5e1">AI-powered web application built with Flask</text>
-    <text x="364" y="128" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748b">Python · Flask · Gunicorn · Responsive UI</text>
-    <line x1="364" y1="148" x2="636" y2="148" stroke="#1e293b" stroke-width="0.9"/>
-    <circle cx="369" cy="169" r="3.8" fill="#10b981"/>
-    <text x="379" y="172.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">Python / HTML</text>
-    <text x="636" y="172.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">★ 0  ⑂ 0</text>
-  </g>
-  <g>
-    <clipPath id="repo-clip-2"><rect x="668" y="50" width="304" height="140" rx="12"/></clipPath>
-    <rect x="668" y="50" width="304" height="140" rx="12" fill="#070d1b" stroke="#1e293b" stroke-width="1"/>
-    <rect x="668" y="50" width="304" height="3" fill="#818cf8" clip-path="url(#repo-clip-2)"/>
-    <text x="684" y="80" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">thweb</text>
-    <rect x="884" y="65" width="74" height="20" rx="10" fill="rgba(129,140,248,0.13)" stroke="rgba(129,140,248,0.45)" stroke-width="0.9"/>
-    <text x="921.0" y="78.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#818cf8">PHP · LABS</text>
-    <text x="684" y="108" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="11.3" fill="#cbd5e1">Full-stack PHP web engineering laboratory</text>
-    <text x="684" y="128" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748b">PHP · Backend Routing · Forms · Lab 01–06</text>
-    <line x1="684" y1="148" x2="956" y2="148" stroke="#1e293b" stroke-width="0.9"/>
-    <circle cx="689" cy="169" r="3.8" fill="#818cf8"/>
-    <text x="699" y="172.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">PHP</text>
-    <text x="956" y="172.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">★ 0  ⑂ 0</text>
-  </g>
-  <g>
-    <clipPath id="repo-clip-3"><rect x="28" y="206" width="304" height="140" rx="12"/></clipPath>
-    <rect x="28" y="206" width="304" height="140" rx="12" fill="#070d1b" stroke="#1e293b" stroke-width="1"/>
-    <rect x="28" y="206" width="304" height="3" fill="#a855f7" clip-path="url(#repo-clip-3)"/>
-    <text x="44" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">th-lap-trinh-web</text>
-    <rect x="244" y="221" width="74" height="20" rx="10" fill="rgba(168,85,247,0.13)" stroke="rgba(168,85,247,0.45)" stroke-width="0.9"/>
-    <text x="281.0" y="234.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#a855f7">WEB · CORE</text>
-    <text x="44" y="264" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="11.3" fill="#cbd5e1">Server-side web programming architecture</text>
-    <text x="44" y="284" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748b">PHP · HTML5 · Dynamic Server Modules</text>
-    <line x1="44" y1="304" x2="316" y2="304" stroke="#1e293b" stroke-width="0.9"/>
-    <circle cx="49" cy="325" r="3.8" fill="#a855f7"/>
-    <text x="59" y="328.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">PHP</text>
-    <text x="316" y="328.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">★ 0  ⑂ 0</text>
-  </g>
-  <g>
-    <clipPath id="repo-clip-4"><rect x="348" y="206" width="304" height="140" rx="12"/></clipPath>
-    <rect x="348" y="206" width="304" height="140" rx="12" fill="#070d1b" stroke="#1e293b" stroke-width="1"/>
-    <rect x="348" y="206" width="304" height="3" fill="#f43f5e" clip-path="url(#repo-clip-4)"/>
-    <text x="364" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">bai02-website</text>
-    <rect x="547" y="221" width="91" height="20" rx="10" fill="rgba(244,63,94,0.13)" stroke="rgba(244,63,94,0.45)" stroke-width="0.9"/>
-    <text x="592.5" y="234.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#f43f5e">UI · FRONTEND</text>
-    <text x="364" y="264" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="11.3" fill="#cbd5e1">Responsive frontend website architecture</text>
-    <text x="364" y="284" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748b">HTML5 · Modern CSS3 · Clean Layout System</text>
-    <line x1="364" y1="304" x2="636" y2="304" stroke="#1e293b" stroke-width="0.9"/>
-    <circle cx="369" cy="325" r="3.8" fill="#f43f5e"/>
-    <text x="379" y="328.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">HTML / CSS</text>
-    <text x="636" y="328.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">★ 0  ⑂ 0</text>
-  </g>
-  <g>
-    <clipPath id="repo-clip-5"><rect x="668" y="206" width="304" height="140" rx="12"/></clipPath>
-    <rect x="668" y="206" width="304" height="140" rx="12" fill="#070d1b" stroke="#1e293b" stroke-width="1"/>
-    <rect x="668" y="206" width="304" height="3" fill="#f59e0b" clip-path="url(#repo-clip-5)"/>
-    <text x="684" y="236" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="14.5" font-weight="800" fill="#f8fafc">ThiCK</text>
-    <rect x="896" y="221" width="62" height="20" rx="10" fill="rgba(245,158,11,0.13)" stroke="rgba(245,158,11,0.45)" stroke-width="0.9"/>
-    <text x="927.0" y="234.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.6" font-weight="700" letter-spacing="0.6" fill="#f59e0b">CAPSTONE</text>
-    <text x="684" y="264" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="11.3" fill="#cbd5e1">Final web engineering capstone repository</text>
-    <text x="684" y="284" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" fill="#64748b">Git Workflow · Release Integration · Web</text>
-    <line x1="684" y1="304" x2="956" y2="304" stroke="#1e293b" stroke-width="0.9"/>
-    <circle cx="689" cy="325" r="3.8" fill="#f59e0b"/>
-    <text x="699" y="328.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">Web Stack</text>
-    <text x="956" y="328.5" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" fill="#94a3b8">★ 0  ⑂ 0</text>
-  </g>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="324" viewBox="0 0 1000 324" role="img" aria-labelledby="title desc">
+<title id="title">Featured repositories</title><desc id="desc">Six selected tmqahihi repositories, their purpose and technology stacks.</desc>
+<defs><linearGradient id="bg" x2=".98" y2="1"><stop stop-color="#071720"/><stop offset=".46" stop-color="#070d17"/><stop offset="1" stop-color="#160d1c"/></linearGradient><linearGradient id="rim"><stop stop-color="#179caa"/><stop offset=".48" stop-color="#253744"/><stop offset="1" stop-color="#9c4466"/></linearGradient><linearGradient id="silver" x2=".8" y2=".8"><stop stop-color="#f4ffff"/><stop offset=".56" stop-color="#dae5f2"/><stop offset="1" stop-color="#83a8c3"/></linearGradient><radialGradient id="aura"><stop stop-color="#19cfb5" stop-opacity=".52"/><stop offset=".38" stop-color="#0d8f89" stop-opacity=".35"/><stop offset="1" stop-color="#0a4245" stop-opacity="0"/></radialGradient><pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#192d35" stroke-width=".45"/><circle cx="1" cy="1" r=".7" fill="#294447"/></pattern><style>.cursor{animation:slide 17s ease-in-out infinite alternate}@keyframes slide{to{transform:translateX(var(--travel))}}.sweep{animation:spin 11s linear infinite}.orbit{animation:spin 39s linear infinite reverse}.beacon{animation:pulse 2.8s ease-in-out infinite}.wave{animation:wave 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.3}}@keyframes wave{to{stroke-dashoffset:-96}}@media(prefers-reduced-motion:reduce){.sweep,.orbit,.beacon,.wave,.cursor{animation:none}}</style></defs>
+<rect x="1" y="1" width="998" height="322" rx="15" fill="url(#bg)" stroke="url(#rim)" /><rect x="7" y="7" width="986" height="310" rx="11" fill="none" stroke="#14232d" />
+<circle cx="28.00" cy="28.00" r="3.3" fill="#3cdae7" stroke="none" />
+<text x="39" y="32" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" letter-spacing="0.7" text-anchor="start" fill="#e4f0fb">FEATURED REPOSITORIES</text>
+<text x="975" y="32" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" letter-spacing="0" text-anchor="end" fill="#9badbd">06  /  PROJECTS</text>
+<rect x="25.0" y="48" width="308.6666666666667" height="117" rx="7" fill="#0b1320" stroke="#253444" />
+<rect x="26.0" y="48" width="306.6666666666667" height="2" rx="0" fill="#3cdae7" stroke="none" />
+<text x="38.0" y="79" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#e4f0fb">dochotmail</text>
+<text x="320.6666666666667" y="76" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="end" fill="#3cdae7">↗</text>
+<text x="38.0" y="105" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" fill="#c6d4df">Read Outlook mail with Microsoft Graph.</text>
+<line x1="38.0" y1="133" x2="320.6666666666667" y2="133" stroke="#213141" />
+<circle cx="41.00" cy="150.00" r="3" fill="#3cdae7" stroke="none" />
+<text x="52.0" y="154" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start" fill="#9badbd">Electron · Node.js</text>
+<rect x="345.6666666666667" y="48" width="308.6666666666667" height="117" rx="7" fill="#0b1320" stroke="#253444" />
+<rect x="346.6666666666667" y="48" width="306.6666666666667" height="2" rx="0" fill="#51e6b5" stroke="none" />
+<text x="358.6666666666667" y="79" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#e4f0fb">animal-ai</text>
+<text x="641.3333333333334" y="76" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="end" fill="#51e6b5">↗</text>
+<text x="358.6666666666667" y="105" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" fill="#c6d4df">An AI web application built with Flask.</text>
+<line x1="358.6666666666667" y1="133" x2="641.3333333333334" y2="133" stroke="#213141" />
+<circle cx="361.67" cy="150.00" r="3" fill="#51e6b5" stroke="none" />
+<text x="372.6666666666667" y="154" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start" fill="#9badbd">Python · Flask</text>
+<rect x="666.3333333333334" y="48" width="308.6666666666667" height="117" rx="7" fill="#0b1320" stroke="#253444" />
+<rect x="667.3333333333334" y="48" width="306.6666666666667" height="2" rx="0" fill="#ad9afa" stroke="none" />
+<text x="679.3333333333334" y="79" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#e4f0fb">thweb</text>
+<text x="962.0" y="76" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="end" fill="#ad9afa">↗</text>
+<text x="679.3333333333334" y="105" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" fill="#c6d4df">PHP forms, routing and web exercises.</text>
+<line x1="679.3333333333334" y1="133" x2="962.0" y2="133" stroke="#213141" />
+<circle cx="682.33" cy="150.00" r="3" fill="#ad9afa" stroke="none" />
+<text x="693.3333333333334" y="154" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start" fill="#9badbd">PHP · Web</text>
+<rect x="25.0" y="177" width="308.6666666666667" height="117" rx="7" fill="#0b1320" stroke="#253444" />
+<rect x="26.0" y="177" width="306.6666666666667" height="2" rx="0" fill="#ff658f" stroke="none" />
+<text x="38.0" y="208" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#e4f0fb">th-lap-trinh-web</text>
+<text x="320.6666666666667" y="205" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="end" fill="#ff658f">↗</text>
+<text x="38.0" y="234" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" fill="#c6d4df">Server-side web programming labs.</text>
+<line x1="38.0" y1="262" x2="320.6666666666667" y2="262" stroke="#213141" />
+<circle cx="41.00" cy="279.00" r="3" fill="#ff658f" stroke="none" />
+<text x="52.0" y="283" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start" fill="#9badbd">PHP · HTML</text>
+<rect x="345.6666666666667" y="177" width="308.6666666666667" height="117" rx="7" fill="#0b1320" stroke="#253444" />
+<rect x="346.6666666666667" y="177" width="306.6666666666667" height="2" rx="0" fill="#edbb73" stroke="none" />
+<text x="358.6666666666667" y="208" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#e4f0fb">bai02-website</text>
+<text x="641.3333333333334" y="205" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="end" fill="#edbb73">↗</text>
+<text x="358.6666666666667" y="234" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" fill="#c6d4df">Responsive layouts built for the web.</text>
+<line x1="358.6666666666667" y1="262" x2="641.3333333333334" y2="262" stroke="#213141" />
+<circle cx="361.67" cy="279.00" r="3" fill="#edbb73" stroke="none" />
+<text x="372.6666666666667" y="283" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start" fill="#9badbd">HTML · CSS</text>
+<rect x="666.3333333333334" y="177" width="308.6666666666667" height="117" rx="7" fill="#0b1320" stroke="#253444" />
+<rect x="667.3333333333334" y="177" width="306.6666666666667" height="2" rx="0" fill="#79bfff" stroke="none" />
+<text x="679.3333333333334" y="208" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="19" font-weight="700" letter-spacing="-0.55" text-anchor="start" fill="#e4f0fb">ThiCK</text>
+<text x="962.0" y="205" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="16" font-weight="600" letter-spacing="0" text-anchor="end" fill="#79bfff">↗</text>
+<text x="679.3333333333334" y="234" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="14" font-weight="400" letter-spacing="0" text-anchor="start" fill="#c6d4df">Final web development project.</text>
+<line x1="679.3333333333334" y1="262" x2="962.0" y2="262" stroke="#213141" />
+<circle cx="682.33" cy="279.00" r="3" fill="#79bfff" stroke="none" />
+<text x="693.3333333333334" y="283" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="start" fill="#9badbd">Web engineering</text>
 </svg>

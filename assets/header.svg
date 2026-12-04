@@ -1,151 +1,33 @@
-<svg viewBox="0 0 900 300" width="900" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="TÔN MINH QUÂN — Cybersecurity Researcher" font-family="'Courier New',Consolas,ui-monospace,monospace">
-<title>TÔN MINH QUÂN — Cybersecurity Researcher hero header</title>
-<desc>Holographic glitch cyber console header with RGB-split name, binary rain side margins, scan beam, alias tmqahihi, role and status readouts.</desc>
-<defs>
-<linearGradient id="hg-panel" x1="0" y1="0" x2="0" y2="1">
-<stop offset="0" stop-color="#0d111a"/><stop offset="1" stop-color="#090c12"/>
-</linearGradient>
-<linearGradient id="hg-name" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#22d3ee"/><stop offset="0.5" stop-color="#7fe6f5"/><stop offset="1" stop-color="#ff5cf2"/>
-</linearGradient>
-<linearGradient id="hg-shim" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.45" stop-color="#ffffff" stop-opacity="0"/><stop offset="0.5" stop-color="#ffffff" stop-opacity="0.85"/><stop offset="0.55" stop-color="#ffffff" stop-opacity="0"/><stop offset="1" stop-color="#ffffff" stop-opacity="0"/>
-</linearGradient>
-<linearGradient id="hg-beam" x1="0" y1="0" x2="1" y2="0">
-<stop offset="0" stop-color="#22d3ee" stop-opacity="0"/><stop offset="0.5" stop-color="#22d3ee" stop-opacity="0.5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-</linearGradient>
-<radialGradient id="hg-glowC" cx="0.5" cy="0.5" r="0.5">
-<stop offset="0" stop-color="#22d3ee" stop-opacity="0.5"/><stop offset="1" stop-color="#22d3ee" stop-opacity="0"/>
-</radialGradient>
-<radialGradient id="hg-glowM" cx="0.5" cy="0.5" r="0.5">
-<stop offset="0" stop-color="#ff5cf2" stop-opacity="0.45"/><stop offset="1" stop-color="#ff5cf2" stop-opacity="0"/>
-</radialGradient>
-<radialGradient id="hg-vig" cx="0.5" cy="0.5" r="0.75">
-<stop offset="0.55" stop-color="#000000" stop-opacity="0"/><stop offset="1" stop-color="#000000" stop-opacity="0.55"/>
-</radialGradient>
-<filter id="hg-bloom" x="-40%" y="-60%" width="180%" height="220%">
-<feGaussianBlur stdDeviation="4" result="b"/>
-<feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge>
-</filter>
-<filter id="hg-soft" x="-60%" y="-60%" width="220%" height="220%">
-<feGaussianBlur stdDeviation="2.2"/>
-</filter>
-<filter id="hg-blob" x="-80%" y="-80%" width="260%" height="260%">
-<feGaussianBlur stdDeviation="34"/>
-</filter>
-<pattern id="hg-scan" width="3" height="3" patternUnits="userSpaceOnUse">
-<rect width="3" height="1" fill="#ffffff" opacity="0.022"/>
-</pattern>
-<pattern id="hg-grid" width="30" height="30" patternUnits="userSpaceOnUse">
-<path d="M30 0H0V30" fill="none" stroke="#22d3ee" stroke-width="0.5" opacity="0.05"/>
-</pattern>
-<clipPath id="hg-clip"><rect x="8" y="8" width="884" height="284" rx="12"/></clipPath>
-</defs>
-
-<rect x="0" y="0" width="900" height="300" fill="#0d1117"/>
-
-<g clip-path="url(#hg-clip)">
-<rect x="8" y="8" width="884" height="284" rx="12" fill="url(#hg-panel)"/>
-<rect x="8" y="8" width="884" height="284" fill="url(#hg-grid)"/>
-<ellipse cx="250" cy="150" rx="200" ry="150" fill="url(#hg-glowC)" filter="url(#hg-blob)"/>
-<ellipse cx="690" cy="170" rx="190" ry="150" fill="url(#hg-glowM)" filter="url(#hg-blob)"/>
-
-<g font-size="11" fill="#22d3ee" opacity="0.16" letter-spacing="1">
-<text x="20" y="60">01001110</text>
-<text x="20" y="78">01100111</text>
-<text x="20" y="96">01110101</text>
-<text x="20" y="114">01111001</text>
-<text x="20" y="132">11100110</text>
-<text x="20" y="150">00101110</text>
-<text x="20" y="168">01101011</text>
-<text x="20" y="186">01100001</text>
-<text x="20" y="204">01111010</text>
-<text x="20" y="222">01101110</text>
-<text x="20" y="240">01111001</text>
-<animateTransform attributeName="transform" type="translate" from="0 -20" to="0 0" dur="6s" repeatCount="indefinite"/>
-</g>
-<g font-size="11" fill="#ff5cf2" opacity="0.13" letter-spacing="1" text-anchor="end">
-<text x="880" y="56">10110101</text>
-<text x="880" y="74">01010011</text>
-<text x="880" y="92">01001111</text>
-<text x="880" y="110">01000011</text>
-<text x="880" y="128">11010010</text>
-<text x="880" y="146">01000100</text>
-<text x="880" y="164">01000110</text>
-<text x="880" y="182">01001001</text>
-<text x="880" y="200">01010010</text>
-<text x="880" y="218">01011001</text>
-<text x="880" y="236">01000001</text>
-<animateTransform attributeName="transform" type="translate" from="0 0" to="0 -20" dur="7s" repeatCount="indefinite"/>
-</g>
-
-<g opacity="0.6">
-<rect x="430" y="8" width="3" height="284" fill="url(#hg-beam)" filter="url(#hg-soft)">
-<animate attributeName="x" values="120;760;120" dur="9s" repeatCount="indefinite"/>
-</rect>
-</g>
-
-<g>
-<rect x="32" y="30" width="9" height="9" rx="2" fill="#22d3ee" opacity="0.9"/>
-<rect x="46" y="30" width="9" height="9" rx="2" fill="#566072" opacity="0.7"/>
-<rect x="60" y="30" width="9" height="9" rx="2" fill="#566072" opacity="0.7"/>
-<text x="82" y="38" font-size="11" fill="#22d3ee" letter-spacing="3" filter="url(#hg-soft)">MOD-01 // IDENTITY</text>
-<circle class="hg-ping" cx="200" cy="34.5" r="3.5" fill="none" stroke="#27c93f" stroke-width="1.2"/>
-<circle cx="200" cy="34.5" r="3.5" fill="#27c93f">
-<animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
-</circle>
-<text x="210" y="38" font-size="10" fill="#27c93f" letter-spacing="1">ONLINE</text>
-<text x="868" y="38" font-size="10" fill="#7d8590" text-anchor="end" letter-spacing="1">~/soc/profile.hero · ● REC</text>
-<line x1="32" y1="50" x2="868" y2="50" stroke="#283246" stroke-width="1"/>
-</g>
-
-<g filter="url(#hg-bloom)">
-<text x="450" y="150" text-anchor="middle" font-size="55" font-weight="700" fill="#ff5cf2" opacity="0.55" letter-spacing="2">TÔN MINH QUÂN<animate attributeName="dx" values="0;-3;2;0;-2;0" dur="2.4s" repeatCount="indefinite"/></text>
-<text x="450" y="150" text-anchor="middle" font-size="55" font-weight="700" fill="#22d3ee" opacity="0.55" letter-spacing="2">TÔN MINH QUÂN<animate attributeName="dx" values="0;3;-2;0;2;0" dur="2.4s" repeatCount="indefinite"/></text>
-<text x="450" y="150" text-anchor="middle" font-size="55" font-weight="700" fill="url(#hg-name)" letter-spacing="2">TÔN MINH QUÂN</text>
-<text x="450" y="150" text-anchor="middle" font-size="55" font-weight="700" fill="url(#hg-shim)" letter-spacing="2" opacity="0">TÔN MINH QUÂN<animate attributeName="opacity" values="0;0;1;0;0" dur="5s" repeatCount="indefinite"/></text>
-</g>
-
-<g text-anchor="middle">
-<text x="450" y="183" font-size="14" fill="#9aa6b8" letter-spacing="2">alias <tspan fill="#22d3ee" font-weight="700">tmqahihi</tspan> <tspan fill="#566072">·</tspan> @tmqahihi<tspan fill="#22d3ee">_</tspan><animate attributeName="opacity" values="1;1;0.25;1" dur="1.1s" repeatCount="indefinite"/></text>
-<text x="450" y="207" font-size="13" fill="#e6edf3" letter-spacing="1.5">Cybersecurity Researcher · DFIR · Detection Engineering · Threat Hunting</text>
-<text x="450" y="229" font-size="12" fill="#22d3ee" letter-spacing="4" filter="url(#hg-soft)">UNDERSTAND · DETECT · DEFEND</text>
-</g>
-
-<g>
-<circle class="hg-ping" cx="350" cy="252" r="3.5" fill="none" stroke="#27c93f" stroke-width="1.2"/>
-<circle cx="350" cy="252" r="3.5" fill="#27c93f">
-<animate attributeName="opacity" values="1;0.35;1" dur="1.6s" repeatCount="indefinite"/>
-</circle>
-<text x="362" y="256" font-size="11" fill="#27c93f" letter-spacing="1">OPEN TO COLLABORATE</text>
-<rect x="500" y="244" width="2" height="14" fill="#283246"/>
-<text x="450" y="278" text-anchor="middle" font-size="10.5" fill="#7d8590" letter-spacing="1">Python · Bash · PowerShell · Splunk · ELK · YARA · Sigma · MITRE ATT&amp;CK</text>
-</g>
-
-<rect x="8" y="8" width="884" height="284" fill="url(#hg-scan)"/>
-<rect x="8" y="8" width="884" height="284" fill="url(#hg-vig)"/>
-<rect x="8" y="8" width="884" height="284" rx="12" fill="none" stroke="#22d3ee" stroke-width="1" opacity="0.16"/>
-</g>
-
-<rect x="8" y="8" width="884" height="284" rx="12" fill="none" stroke="#222b3d" stroke-width="1.2"/>
-
-<g stroke="#22d3ee" stroke-width="1.6" fill="none" opacity="0.75" stroke-linecap="round">
-<path d="M22 40 V22 H40"/>
-<path d="M860 22 H878 V40"/>
-<path d="M22 260 V278 H40"/>
-<path d="M878 260 V278 H860"/>
-</g>
-<g stroke="#22d3ee" stroke-width="3" opacity="0.6">
-<line x1="450" y1="14" x2="450" y2="20"/>
-<line x1="450" y1="280" x2="450" y2="286"/>
-</g>
-
-<style>
-@keyframes hgping{0%{transform:scale(1);opacity:.5}70%,100%{transform:scale(2.9);opacity:0}}
-.hg-ping{animation:hgping 2.8s ease-out infinite;transform-box:fill-box;transform-origin:center}
-@media (prefers-reduced-motion: reduce){
-* { animation: none !important; }
-animate, animateTransform { display: none; }
-}
-</style>
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="538" viewBox="0 0 1000 538" role="img" aria-labelledby="title desc">
+<title id="title">TÔN MINH QUÂN · tmqahihi</title><desc id="desc">Systems, application security and full-stack engineering. Animated radar and three areas of focus.</desc>
+<defs><linearGradient id="bg" x2=".98" y2="1"><stop stop-color="#071720"/><stop offset=".46" stop-color="#070d17"/><stop offset="1" stop-color="#160d1c"/></linearGradient><linearGradient id="rim"><stop stop-color="#179caa"/><stop offset=".48" stop-color="#253744"/><stop offset="1" stop-color="#9c4466"/></linearGradient><linearGradient id="silver" x2=".8" y2=".8"><stop stop-color="#f4ffff"/><stop offset=".56" stop-color="#dae5f2"/><stop offset="1" stop-color="#83a8c3"/></linearGradient><radialGradient id="aura"><stop stop-color="#19cfb5" stop-opacity=".52"/><stop offset=".38" stop-color="#0d8f89" stop-opacity=".35"/><stop offset="1" stop-color="#0a4245" stop-opacity="0"/></radialGradient><pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#192d35" stroke-width=".45"/><circle cx="1" cy="1" r=".7" fill="#294447"/></pattern><style>.cursor{animation:slide 17s ease-in-out infinite alternate}@keyframes slide{to{transform:translateX(var(--travel))}}.sweep{animation:spin 11s linear infinite}.orbit{animation:spin 39s linear infinite reverse}.beacon{animation:pulse 2.8s ease-in-out infinite}.wave{animation:wave 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.3}}@keyframes wave{to{stroke-dashoffset:-96}}@media(prefers-reduced-motion:reduce){.sweep,.orbit,.beacon,.wave,.cursor{animation:none}}</style></defs>
+<rect x="1" y="1" width="998" height="536" rx="15" fill="url(#bg)" stroke="url(#rim)" /><rect x="7" y="7" width="986" height="524" rx="11" fill="none" stroke="#14232d" />
+<rect x="12" y="12" width="976" height="514" rx="9" fill="url(#mesh)" stroke="none" opacity=".52"/>
+<circle cx="44.00" cy="35.00" r="3.6" fill="#51e6b5" stroke="none" />
+<text x="55" y="39" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="700" letter-spacing="1.4" text-anchor="start" fill="#3cdae7">SECURITY LAB</text>
+<text x="960" y="39" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="11" font-weight="600" letter-spacing="0.6" text-anchor="end" fill="#9badbd">VIET NAM  /  UTC+7</text>
+<line x1="40" y1="57" x2="960" y2="57" stroke="#213141" />
+<g transform="translate(776 239) scale(1.13)"><circle cx="0.00" cy="0.00" r="173" fill="url(#aura)" stroke="none" /><circle cx="0.00" cy="0.00" r="133" fill="none" stroke="#314651" /><circle cx="0.00" cy="0.00" r="121" fill="none" stroke="#34616b" stroke-dasharray="3 6"/><line x1="132.0" y1="0.0" x2="142.0" y2="0.0" stroke="#3cdae7" /><line x1="137.47" y1="12.03" x2="141.46" y2="12.38" stroke="#48646e" /><line x1="135.9" y1="23.96" x2="139.84" y2="24.66" stroke="#48646e" /><line x1="133.3" y1="35.72" x2="137.16" y2="36.75" stroke="#48646e" /><line x1="129.68" y1="47.2" x2="133.44" y2="48.57" stroke="#48646e" /><line x1="125.07" y1="58.32" x2="128.7" y2="60.01" stroke="#48646e" /><line x1="114.32" y1="66.0" x2="122.98" y2="71.0" stroke="#3cdae7" /><line x1="113.04" y1="79.15" x2="116.32" y2="81.45" stroke="#48646e" /><line x1="105.71" y1="88.7" x2="108.78" y2="91.28" stroke="#48646e" /><line x1="97.58" y1="97.58" x2="100.41" y2="100.41" stroke="#48646e" /><line x1="88.7" y1="105.71" x2="91.28" y2="108.78" stroke="#48646e" /><line x1="79.15" y1="113.04" x2="81.45" y2="116.32" stroke="#48646e" /><line x1="66.0" y1="114.32" x2="71.0" y2="122.98" stroke="#3cdae7" /><line x1="58.32" y1="125.07" x2="60.01" y2="128.7" stroke="#48646e" /><line x1="47.2" y1="129.68" x2="48.57" y2="133.44" stroke="#48646e" /><line x1="35.72" y1="133.3" x2="36.75" y2="137.16" stroke="#48646e" /><line x1="23.96" y1="135.9" x2="24.66" y2="139.84" stroke="#48646e" /><line x1="12.03" y1="137.47" x2="12.38" y2="141.46" stroke="#48646e" /><line x1="0.0" y1="132.0" x2="0.0" y2="142.0" stroke="#3cdae7" /><line x1="-12.03" y1="137.47" x2="-12.38" y2="141.46" stroke="#48646e" /><line x1="-23.96" y1="135.9" x2="-24.66" y2="139.84" stroke="#48646e" /><line x1="-35.72" y1="133.3" x2="-36.75" y2="137.16" stroke="#48646e" /><line x1="-47.2" y1="129.68" x2="-48.57" y2="133.44" stroke="#48646e" /><line x1="-58.32" y1="125.07" x2="-60.01" y2="128.7" stroke="#48646e" /><line x1="-66.0" y1="114.32" x2="-71.0" y2="122.98" stroke="#3cdae7" /><line x1="-79.15" y1="113.04" x2="-81.45" y2="116.32" stroke="#48646e" /><line x1="-88.7" y1="105.71" x2="-91.28" y2="108.78" stroke="#48646e" /><line x1="-97.58" y1="97.58" x2="-100.41" y2="100.41" stroke="#48646e" /><line x1="-105.71" y1="88.7" x2="-108.78" y2="91.28" stroke="#48646e" /><line x1="-113.04" y1="79.15" x2="-116.32" y2="81.45" stroke="#48646e" /><line x1="-114.32" y1="66.0" x2="-122.98" y2="71.0" stroke="#3cdae7" /><line x1="-125.07" y1="58.32" x2="-128.7" y2="60.01" stroke="#48646e" /><line x1="-129.68" y1="47.2" x2="-133.44" y2="48.57" stroke="#48646e" /><line x1="-133.3" y1="35.72" x2="-137.16" y2="36.75" stroke="#48646e" /><line x1="-135.9" y1="23.96" x2="-139.84" y2="24.66" stroke="#48646e" /><line x1="-137.47" y1="12.03" x2="-141.46" y2="12.38" stroke="#48646e" /><line x1="-132.0" y1="0.0" x2="-142.0" y2="0.0" stroke="#3cdae7" /><line x1="-137.47" y1="-12.03" x2="-141.46" y2="-12.38" stroke="#48646e" /><line x1="-135.9" y1="-23.96" x2="-139.84" y2="-24.66" stroke="#48646e" /><line x1="-133.3" y1="-35.72" x2="-137.16" y2="-36.75" stroke="#48646e" /><line x1="-129.68" y1="-47.2" x2="-133.44" y2="-48.57" stroke="#48646e" /><line x1="-125.07" y1="-58.32" x2="-128.7" y2="-60.01" stroke="#48646e" /><line x1="-114.32" y1="-66.0" x2="-122.98" y2="-71.0" stroke="#3cdae7" /><line x1="-113.04" y1="-79.15" x2="-116.32" y2="-81.45" stroke="#48646e" /><line x1="-105.71" y1="-88.7" x2="-108.78" y2="-91.28" stroke="#48646e" /><line x1="-97.58" y1="-97.58" x2="-100.41" y2="-100.41" stroke="#48646e" /><line x1="-88.7" y1="-105.71" x2="-91.28" y2="-108.78" stroke="#48646e" /><line x1="-79.15" y1="-113.04" x2="-81.45" y2="-116.32" stroke="#48646e" /><line x1="-66.0" y1="-114.32" x2="-71.0" y2="-122.98" stroke="#3cdae7" /><line x1="-58.32" y1="-125.07" x2="-60.01" y2="-128.7" stroke="#48646e" /><line x1="-47.2" y1="-129.68" x2="-48.57" y2="-133.44" stroke="#48646e" /><line x1="-35.72" y1="-133.3" x2="-36.75" y2="-137.16" stroke="#48646e" /><line x1="-23.96" y1="-135.9" x2="-24.66" y2="-139.84" stroke="#48646e" /><line x1="-12.03" y1="-137.47" x2="-12.38" y2="-141.46" stroke="#48646e" /><line x1="-0.0" y1="-132.0" x2="-0.0" y2="-142.0" stroke="#3cdae7" /><line x1="12.03" y1="-137.47" x2="12.38" y2="-141.46" stroke="#48646e" /><line x1="23.96" y1="-135.9" x2="24.66" y2="-139.84" stroke="#48646e" /><line x1="35.72" y1="-133.3" x2="36.75" y2="-137.16" stroke="#48646e" /><line x1="47.2" y1="-129.68" x2="48.57" y2="-133.44" stroke="#48646e" /><line x1="58.32" y1="-125.07" x2="60.01" y2="-128.7" stroke="#48646e" /><line x1="66.0" y1="-114.32" x2="71.0" y2="-122.98" stroke="#3cdae7" /><line x1="79.15" y1="-113.04" x2="81.45" y2="-116.32" stroke="#48646e" /><line x1="88.7" y1="-105.71" x2="91.28" y2="-108.78" stroke="#48646e" /><line x1="97.58" y1="-97.58" x2="100.41" y2="-100.41" stroke="#48646e" /><line x1="105.71" y1="-88.7" x2="108.78" y2="-91.28" stroke="#48646e" /><line x1="113.04" y1="-79.15" x2="116.32" y2="-81.45" stroke="#48646e" /><line x1="114.32" y1="-66.0" x2="122.98" y2="-71.0" stroke="#3cdae7" /><line x1="125.07" y1="-58.32" x2="128.7" y2="-60.01" stroke="#48646e" /><line x1="129.68" y1="-47.2" x2="133.44" y2="-48.57" stroke="#48646e" /><line x1="133.3" y1="-35.72" x2="137.16" y2="-36.75" stroke="#48646e" /><line x1="135.9" y1="-23.96" x2="139.84" y2="-24.66" stroke="#48646e" /><line x1="137.47" y1="-12.03" x2="141.46" y2="-12.38" stroke="#48646e" /><circle cx="0.00" cy="0.00" r="37" fill="none" stroke="#35646b" stroke-dasharray="2 4"/><circle cx="0.00" cy="0.00" r="61" fill="none" stroke="#35646b" stroke-dasharray="2 4"/><circle cx="0.00" cy="0.00" r="90" fill="none" stroke="#35646b" stroke-dasharray="2 4"/><line x1="-146" y1="0" x2="146" y2="0" stroke="#29454d" /><line x1="0" y1="-147" x2="0" y2="147" stroke="#29454d" /><g class="sweep"><path d="M0 0L0 -116A116 116 0 0 1 80 -84Z" stroke="none" fill="#3cdae7" stroke-linejoin="round" opacity=".11"/><line x1="0" y1="0" x2="80" y2="-84" stroke="#3cdae7" opacity=".65"/></g><circle cx="0.00" cy="0.00" r="48" fill="#081a23" stroke="#3cdae7" /><circle cx="0.00" cy="0.00" r="41" fill="none" stroke="#286369" /><path d="M0 -25L22 -16V2Q17 16 0 25Q-17 16 -22 2V-16Z" stroke="#51e6b5" fill="#103a3b" stroke-linejoin="round" stroke-width="1.6"/><path d="M-10 0L-2 9L14 -9" stroke="#51e6b5" fill="none" stroke-linejoin="round" stroke-width="3"/><circle cx="-63.72" cy="-98.12" r="7" fill="#3cdae7" stroke="none" opacity=".13" class="beacon"/><circle cx="-63.72" cy="-98.12" r="2.8" fill="#3cdae7" stroke="none" /><text x="-56.7" y="-104.1" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="600" letter-spacing="0" text-anchor="start" fill="#3cdae7">API</text><circle cx="84.69" cy="-35.95" r="7" fill="#ff658f" stroke="none" opacity=".13" class="beacon"/><circle cx="84.69" cy="-35.95" r="2.8" fill="#ff658f" stroke="none" /><text x="91.7" y="-41.9" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="600" letter-spacing="0" text-anchor="start" fill="#ff658f">TCP</text><circle cx="-42.20" cy="99.41" r="7" fill="#51e6b5" stroke="none" opacity=".13" class="beacon"/><circle cx="-42.20" cy="99.41" r="2.8" fill="#51e6b5" stroke="none" /><text x="-35.2" y="93.4" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="600" letter-spacing="0" text-anchor="start" fill="#51e6b5">LOG</text><g class="orbit"><circle cx="0.00" cy="0.00" r="137" fill="none" stroke="#3cdae7" stroke-dasharray="18 843" stroke-width="2.5"/></g></g>
+<text x="40" y="100" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="15" font-weight="700" letter-spacing="2" text-anchor="start" fill="#3cdae7">@tmqahihi</text>
+<text x="38" y="165" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="58" font-weight="700" letter-spacing="-1.5" text-anchor="start" fill="url(#silver)">TÔN MINH QUÂN</text>
+<text x="40" y="204" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="17" font-weight="600" letter-spacing="1.15" text-anchor="start" fill="#e4f0fb">SYSTEMS &amp; APPLICATION SECURITY</text>
+<text x="40" y="230" font-family="Inter,'Segoe UI',Arial,sans-serif" font-size="15" font-weight="400" letter-spacing="0" text-anchor="start" fill="#9badbd">Web applications, automation and network defense.</text>
+<path d="M40 271l4 -4 4 4 -4 4Z" stroke="none" fill="#ff658f" stroke-linejoin="round" />
+<text x="55" y="276" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0.55" text-anchor="start" fill="#ff658f">APPLICATION SECURITY</text>
+<rect x="41" y="285" width="107" height="25" rx="5" fill="#0c1620" stroke="#ff658f" stroke-opacity=".39"/><text x="94.5" y="302" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">API security</text>
+<rect x="155" y="285" width="100" height="25" rx="5" fill="#0c1620" stroke="#ff658f" stroke-opacity=".39"/><text x="205.0" y="302" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">Web testing</text>
+<rect x="262" y="285" width="55" height="25" rx="5" fill="#0c1620" stroke="#ff658f" stroke-opacity=".39"/><text x="289.5" y="302" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">OWASP</text>
+<path d="M40 321l4 -4 4 4 -4 4Z" stroke="none" fill="#3cdae7" stroke-linejoin="round" />
+<text x="55" y="326" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0.55" text-anchor="start" fill="#3cdae7">DEFENSIVE OPERATIONS</text>
+<rect x="41" y="335" width="122" height="25" rx="5" fill="#0c1620" stroke="#3cdae7" stroke-opacity=".39"/><text x="102.0" y="352" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">Threat hunting</text>
+<rect x="170" y="335" width="100" height="25" rx="5" fill="#0c1620" stroke="#3cdae7" stroke-opacity=".39"/><text x="220.0" y="352" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">SIEM &amp; logs</text>
+<rect x="277" y="335" width="55" height="25" rx="5" fill="#0c1620" stroke="#3cdae7" stroke-opacity=".39"/><text x="304.5" y="352" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">Linux</text>
+<path d="M40 371l4 -4 4 4 -4 4Z" stroke="none" fill="#51e6b5" stroke-linejoin="round" />
+<text x="55" y="376" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="14" font-weight="700" letter-spacing="0.55" text-anchor="start" fill="#51e6b5">WEB &amp; AUTOMATION</text>
+<rect x="41" y="385" width="122" height="25" rx="5" fill="#0c1620" stroke="#51e6b5" stroke-opacity=".39"/><text x="102.0" y="402" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">Python / Flask</text>
+<rect x="170" y="385" width="70" height="25" rx="5" fill="#0c1620" stroke="#51e6b5" stroke-opacity=".39"/><text x="205.0" y="402" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">Node.js</text>
+<rect x="247" y="385" width="78" height="25" rx="5" fill="#0c1620" stroke="#51e6b5" stroke-opacity=".39"/><text x="286.0" y="402" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="12" font-weight="500" letter-spacing="0" text-anchor="middle" fill="#e4f0fb">Electron</text>
+<rect x="40" y="442" width="920" height="53" rx="7" fill="#070e18" stroke="#233b41" /><text x="53" y="459" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="700" letter-spacing="1" text-anchor="start" fill="#3cdae7">SIGNAL MONITOR</text><text x="947" y="459" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="9" font-weight="500" letter-spacing="1" text-anchor="end" fill="#9badbd">ILLUSTRATION</text><path d="M52.0 478.0 L56.0 479.1 L60.0 480.2 L64.0 481.1 L68.0 481.9 L72.0 482.6 L76.0 483.0 L80.0 483.2 L84.0 483.1 L88.0 482.8 L92.0 482.4 L96.0 481.7 L100.0 480.9 L104.0 479.9 L108.0 478.9 L112.0 477.9 L116.0 476.9 L120.0 476.0 L124.0 475.2 L128.0 474.6 L132.0 474.1 L136.0 473.8 L140.0 473.8 L144.0 473.9 L148.0 474.2 L152.0 474.6 L156.0 475.2 L160.0 475.9 L164.0 476.6 L168.0 477.4 L172.0 478.1 L176.0 478.8 L180.0 479.4 L184.0 480.0 L188.0 480.3 L192.0 480.6 L196.0 480.7 L200.0 480.7 L204.0 480.6 L208.0 480.3 L212.0 480.0 L216.0 479.6 L220.0 479.2 L224.0 478.8 L228.0 478.3 L232.0 477.9 L236.0 477.6 L240.0 477.3 L244.0 477.0 L248.0 476.9 L252.0 476.8 L256.0 476.8 L260.0 476.8 L264.0 476.9 L268.0 477.1 L272.0 477.2 L276.0 477.4 L280.0 477.6 L284.0 477.8 L288.0 477.9 L292.0 478.0 L296.0 478.1 L300.0 478.2 L304.0 478.2 L308.0 478.2 L312.0 478.2 L316.0 478.2 L320.0 478.2 L324.0 478.1 L328.0 478.1 L332.0 478.1 L336.0 478.0 L340.0 478.0 L344.0 478.0 L348.0 478.0 L352.0 478.0 L356.0 478.0 L360.0 478.0 L364.0 478.0 L368.0 478.0 L372.0 478.0 L376.0 477.9 L380.0 477.9 L384.0 477.9 L388.0 477.8 L392.0 477.8 L396.0 477.8 L400.0 477.8 L404.0 477.9 L408.0 478.0 L412.0 478.0 L416.0 478.2 L420.0 478.3 L424.0 478.5 L428.0 478.6 L432.0 478.8 L436.0 478.9 L440.0 479.0 L444.0 479.1 L448.0 479.1 L452.0 479.0 L456.0 478.9 L460.0 478.7 L464.0 478.5 L468.0 478.2 L472.0 477.8 L476.0 477.4 L480.0 477.0 L484.0 476.6 L488.0 476.2 L492.0 475.9 L496.0 475.6 L500.0 475.5 L504.0 475.4 L508.0 475.5 L512.0 475.7 L516.0 476.1 L520.0 476.5 L524.0 477.1 L528.0 477.7 L532.0 478.4 L536.0 479.2 L540.0 479.9 L544.0 480.6 L548.0 481.2 L552.0 481.6 L556.0 481.9 L560.0 482.1 L564.0 482.1 L568.0 481.8 L572.0 481.4 L576.0 480.9 L580.0 480.1 L584.0 479.2 L588.0 478.3 L592.0 477.3 L596.0 476.3 L600.0 475.4 L604.0 474.5 L608.0 473.8 L612.0 473.3 L616.0 473.0 L620.0 472.9 L624.0 473.0 L628.0 473.4 L632.0 473.9 L636.0 474.7 L640.0 475.6 L644.0 476.7 L648.0 477.7 L652.0 478.9 L656.0 479.9 L660.0 480.9 L664.0 481.8 L668.0 482.5 L672.0 482.9 L676.0 483.2 L680.0 483.2 L684.0 483.0 L688.0 482.5 L692.0 481.9 L696.0 481.1 L700.0 480.2 L704.0 479.2 L708.0 478.2 L712.0 477.1 L716.0 476.2 L720.0 475.3 L724.0 474.6 L728.0 474.1 L732.0 473.8 L736.0 473.6 L740.0 473.7 L744.0 473.9 L748.0 474.4 L752.0 474.9 L756.0 475.6 L760.0 476.4 L764.0 477.2 L768.0 477.9 L772.0 478.7 L776.0 479.4 L780.0 479.9 L784.0 480.4 L788.0 480.7 L792.0 480.9 L796.0 480.9 L800.0 480.8 L804.0 480.6 L808.0 480.3 L812.0 479.9 L816.0 479.4 L820.0 478.9 L824.0 478.4 L828.0 478.0 L832.0 477.6 L836.0 477.2 L840.0 477.0 L844.0 476.8 L848.0 476.7 L852.0 476.6 L856.0 476.7 L860.0 476.8 L864.0 476.9 L868.0 477.1 L872.0 477.3 L876.0 477.5 L880.0 477.7 L884.0 477.9 L888.0 478.0 L892.0 478.1 L896.0 478.2 L900.0 478.3 L904.0 478.3 L908.0 478.3 L912.0 478.3 L916.0 478.2 L920.0 478.2 L924.0 478.1 L928.0 478.1 L932.0 478.1 L936.0 478.0 L940.0 478.0 L944.0 478.0" stroke="#51e6b5" fill="none" stroke-linejoin="round" stroke-width="1.25"/><path d="M52.0 480.9 L56.0 480.6 L60.0 480.3 L64.0 479.9 L68.0 479.5 L72.0 479.2 L76.0 478.8 L80.0 478.4 L84.0 478.0 L88.0 477.6 L92.0 477.3 L96.0 477.0 L100.0 476.8 L104.0 476.6 L108.0 476.5 L112.0 476.4 L116.0 476.3 L120.0 476.3 L124.0 476.3 L128.0 476.4 L132.0 476.5 L136.0 476.6 L140.0 476.8 L144.0 476.9 L148.0 477.1 L152.0 477.3 L156.0 477.4 L160.0 477.6 L164.0 477.7 L168.0 477.9 L172.0 478.0 L176.0 478.1 L180.0 478.2 L184.0 478.2 L188.0 478.3 L192.0 478.3 L196.0 478.3 L200.0 478.3 L204.0 478.3 L208.0 478.3 L212.0 478.2 L216.0 478.2 L220.0 478.2 L224.0 478.1 L228.0 478.1 L232.0 478.1 L236.0 478.0 L240.0 478.0 L244.0 478.0 L248.0 478.0 L252.0 478.0 L256.0 478.0 L260.0 478.0 L264.0 478.0 L268.0 478.0 L272.0 478.0 L276.0 478.0 L280.0 478.0 L284.0 477.9 L288.0 477.9 L292.0 477.9 L296.0 477.8 L300.0 477.8 L304.0 477.8 L308.0 477.7 L312.0 477.7 L316.0 477.7 L320.0 477.6 L324.0 477.6 L328.0 477.7 L332.0 477.7 L336.0 477.7 L340.0 477.8 L344.0 477.9 L348.0 478.0 L352.0 478.1 L356.0 478.3 L360.0 478.4 L364.0 478.6 L368.0 478.8 L372.0 479.0 L376.0 479.2 L380.0 479.3 L384.0 479.5 L388.0 479.6 L392.0 479.7 L396.0 479.8 L400.0 479.8 L404.0 479.8 L408.0 479.7 L412.0 479.6 L416.0 479.4 L420.0 479.2 L424.0 479.0 L428.0 478.7 L432.0 478.3 L436.0 478.0 L440.0 477.6 L444.0 477.2 L448.0 476.8 L452.0 476.4 L456.0 476.0 L460.0 475.6 L464.0 475.3 L468.0 475.0 L472.0 474.8 L476.0 474.7 L480.0 474.6 L484.0 474.5 L488.0 474.6 L492.0 474.7 L496.0 474.9 L500.0 475.2 L504.0 475.6 L508.0 476.0 L512.0 476.4 L516.0 476.9 L520.0 477.5 L524.0 478.0 L528.0 478.6 L532.0 479.2 L536.0 479.7 L540.0 480.2 L544.0 480.7 L548.0 481.1 L552.0 481.5 L556.0 481.7 L560.0 481.9 L564.0 482.1 L568.0 482.1 L572.0 482.0 L576.0 481.9 L580.0 481.7 L584.0 481.4 L588.0 481.0 L592.0 480.6 L596.0 480.1 L600.0 479.6 L604.0 479.1 L608.0 478.5 L612.0 478.0 L616.0 477.4 L620.0 476.9 L624.0 476.5 L628.0 476.0 L632.0 475.7 L636.0 475.4 L640.0 475.1 L644.0 474.9 L648.0 474.8 L652.0 474.8 L656.0 474.9 L660.0 475.0 L664.0 475.1 L668.0 475.4 L672.0 475.6 L676.0 475.9 L680.0 476.3 L684.0 476.6 L688.0 477.0 L692.0 477.3 L696.0 477.7 L700.0 478.0 L704.0 478.3 L708.0 478.6 L712.0 478.9 L716.0 479.1 L720.0 479.2 L724.0 479.3 L728.0 479.4 L732.0 479.4 L736.0 479.4 L740.0 479.4 L744.0 479.3 L748.0 479.2 L752.0 479.1 L756.0 479.0 L760.0 478.9 L764.0 478.7 L768.0 478.6 L772.0 478.4 L776.0 478.3 L780.0 478.2 L784.0 478.1 L788.0 478.0 L792.0 477.9 L796.0 477.9 L800.0 477.8 L804.0 477.8 L808.0 477.8 L812.0 477.8 L816.0 477.8 L820.0 477.8 L824.0 477.9 L828.0 477.9 L832.0 477.9 L836.0 477.9 L840.0 478.0 L844.0 478.0 L848.0 478.0 L852.0 478.0 L856.0 478.0 L860.0 478.0 L864.0 478.0 L868.0 478.0 L872.0 478.0 L876.0 478.0 L880.0 478.0 L884.0 478.0 L888.0 478.0 L892.0 478.1 L896.0 478.1 L900.0 478.1 L904.0 478.2 L908.0 478.2 L912.0 478.3 L916.0 478.3 L920.0 478.4 L924.0 478.4 L928.0 478.5 L932.0 478.5 L936.0 478.5 L940.0 478.5 L944.0 478.5" stroke="#3cdae7" fill="none" stroke-linejoin="round" stroke-width="1.25"/><path d="M52.0 477.4 L56.0 477.4 L60.0 477.4 L64.0 477.4 L68.0 477.4 L72.0 477.4 L76.0 477.5 L80.0 477.5 L84.0 477.6 L88.0 477.6 L92.0 477.7 L96.0 477.7 L100.0 477.8 L104.0 477.8 L108.0 477.9 L112.0 477.9 L116.0 477.9 L120.0 477.9 L124.0 478.0 L128.0 478.0 L132.0 478.0 L136.0 478.0 L140.0 478.0 L144.0 478.0 L148.0 478.0 L152.0 478.0 L156.0 478.0 L160.0 478.0 L164.0 478.0 L168.0 478.0 L172.0 478.0 L176.0 478.0 L180.0 478.0 L184.0 478.0 L188.0 478.1 L192.0 478.1 L196.0 478.1 L200.0 478.1 L204.0 478.1 L208.0 478.2 L212.0 478.2 L216.0 478.2 L220.0 478.2 L224.0 478.2 L228.0 478.2 L232.0 478.2 L236.0 478.2 L240.0 478.1 L244.0 478.1 L248.0 478.1 L252.0 478.0 L256.0 477.9 L260.0 477.9 L264.0 477.8 L268.0 477.7 L272.0 477.6 L276.0 477.5 L280.0 477.4 L284.0 477.3 L288.0 477.1 L292.0 477.0 L296.0 476.9 L300.0 476.8 L304.0 476.7 L308.0 476.7 L312.0 476.6 L316.0 476.6 L320.0 476.5 L324.0 476.5 L328.0 476.5 L332.0 476.6 L336.0 476.6 L340.0 476.7 L344.0 476.8 L348.0 477.0 L352.0 477.1 L356.0 477.3 L360.0 477.5 L364.0 477.7 L368.0 477.9 L372.0 478.2 L376.0 478.4 L380.0 478.7 L384.0 478.9 L388.0 479.2 L392.0 479.4 L396.0 479.6 L400.0 479.9 L404.0 480.1 L408.0 480.2 L412.0 480.4 L416.0 480.5 L420.0 480.6 L424.0 480.7 L428.0 480.7 L432.0 480.7 L436.0 480.7 L440.0 480.6 L444.0 480.5 L448.0 480.3 L452.0 480.2 L456.0 480.0 L460.0 479.8 L464.0 479.5 L468.0 479.3 L472.0 479.0 L476.0 478.7 L480.0 478.4 L484.0 478.1 L488.0 477.8 L492.0 477.5 L496.0 477.2 L500.0 476.9 L504.0 476.7 L508.0 476.5 L512.0 476.3 L516.0 476.1 L520.0 475.9 L524.0 475.8 L528.0 475.7 L532.0 475.7 L536.0 475.6 L540.0 475.6 L544.0 475.7 L548.0 475.7 L552.0 475.8 L556.0 475.9 L560.0 476.1 L564.0 476.2 L568.0 476.4 L572.0 476.6 L576.0 476.8 L580.0 477.0 L584.0 477.2 L588.0 477.4 L592.0 477.6 L596.0 477.8 L600.0 477.9 L604.0 478.1 L608.0 478.3 L612.0 478.4 L616.0 478.5 L620.0 478.6 L624.0 478.7 L628.0 478.8 L632.0 478.8 L636.0 478.9 L640.0 478.9 L644.0 478.9 L648.0 478.9 L652.0 478.8 L656.0 478.8 L660.0 478.8 L664.0 478.7 L668.0 478.6 L672.0 478.6 L676.0 478.5 L680.0 478.4 L684.0 478.4 L688.0 478.3 L692.0 478.2 L696.0 478.2 L700.0 478.1 L704.0 478.1 L708.0 478.1 L712.0 478.0 L716.0 478.0 L720.0 478.0 L724.0 478.0 L728.0 478.0 L732.0 478.0 L736.0 478.0 L740.0 478.0 L744.0 478.0 L748.0 478.0 L752.0 478.0 L756.0 478.0 L760.0 478.0 L764.0 478.0 L768.0 478.0 L772.0 478.0 L776.0 478.0 L780.0 478.0 L784.0 478.0 L788.0 478.0 L792.0 477.9 L796.0 477.9 L800.0 477.9 L804.0 477.9 L808.0 477.9 L812.0 477.9 L816.0 477.9 L820.0 477.9 L824.0 477.9 L828.0 478.0 L832.0 478.0 L836.0 478.0 L840.0 478.1 L844.0 478.1 L848.0 478.2 L852.0 478.3 L856.0 478.3 L860.0 478.4 L864.0 478.5 L868.0 478.6 L872.0 478.7 L876.0 478.8 L880.0 478.8 L884.0 478.9 L888.0 479.0 L892.0 479.1 L896.0 479.1 L900.0 479.1 L904.0 479.2 L908.0 479.2 L912.0 479.2 L916.0 479.1 L920.0 479.1 L924.0 479.0 L928.0 478.9 L932.0 478.8 L936.0 478.6 L940.0 478.5 L944.0 478.3" stroke="#ff658f" fill="none" stroke-linejoin="round" stroke-width="1.25"/>
+<text x="40" y="518" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="600" letter-spacing="0.8" text-anchor="start" fill="#9badbd">GITHUB  /  TMQAHIHI</text>
+<text x="960" y="518" font-family="ui-monospace,Consolas,'Liberation Mono',monospace" font-size="10" font-weight="600" letter-spacing="0.8" text-anchor="end" fill="#3cdae7">TMQ  ·  SYSTEMS LAB</text>
 </svg>
