@@ -380,7 +380,7 @@
 <rect x="394.75" y="76.49" width="5.65" height="5.65" rx="0.9418867924528302" fill="#14202e" stroke="none" />
 <rect x="394.75" y="83.74" width="5.65" height="5.65" rx="0.9418867924528302" fill="#14202e" stroke="none" />
 <rect x="394.75" y="90.98" width="5.65" height="5.65" rx="0.9418867924528302" fill="#14202e" stroke="none" />
-<rect x="394.75" y="98.23" width="5.65" height="5.65" rx="0.9418867924528302" fill="#3a2844" stroke="none" />
+<rect x="394.75" y="98.23" width="5.65" height="5.65" rx="0.9418867924528302" fill="#63345d" stroke="none" />
 <line x1="18" y1="123" x2="402" y2="123" stroke="#27313c" stroke-dasharray="2 5"/>
 <g transform="translate(18 123)"><g class="cursor" style="--travel:362px"><rect x="0" y="-2" width="5" height="4" rx="1" fill="#245866" stroke="none" /><rect x="6" y="-2" width="6" height="4" rx="1" fill="#378e99" stroke="none" /><rect x="13" y="-3" width="8" height="6" rx="1" fill="#3cdae7" stroke="none" /></g></g>
 </svg>
