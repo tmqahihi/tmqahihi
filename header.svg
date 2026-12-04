@@ -1,0 +1,377 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 680" width="100%" role="img" aria-label="TÔN MINH QUÂN (tmqahihi) — Sovereign Cyberdeck Architecture">
+  <defs>
+    <!-- Card Obsidian Backdrop -->
+    <linearGradient id="bg-obsidian" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#040711"/>
+      <stop offset="45%" stop-color="#020409"/>
+      <stop offset="82%" stop-color="#010206"/>
+      <stop offset="100%" stop-color="#000103"/>
+    </linearGradient>
+
+    <!-- Luminous Outer Bezel -->
+    <linearGradient id="bezel-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.95"/>
+      <stop offset="28%" stop-color="#e2e8f0" stop-opacity="0.35"/>
+      <stop offset="55%" stop-color="#6366f1" stop-opacity="0.75"/>
+      <stop offset="80%" stop-color="#10b981" stop-opacity="0.75"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0.85"/>
+    </linearGradient>
+
+    <!-- Dock Glass Border -->
+    <linearGradient id="dock-border" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.65"/>
+      <stop offset="50%" stop-color="#334155" stop-opacity="0.65"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0.65"/>
+    </linearGradient>
+
+    <!-- Dock Surface -->
+    <linearGradient id="dock-bg" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#071022"/>
+      <stop offset="100%" stop-color="#030712"/>
+    </linearGradient>
+
+    <!-- Liquid Titanium Hero Name -->
+    <linearGradient id="liquid-titanium" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="30%" stop-color="#f8fafc"/>
+      <stop offset="65%" stop-color="#cbd5e1"/>
+      <stop offset="88%" stop-color="#94a3b8"/>
+      <stop offset="100%" stop-color="#e2e8f0"/>
+    </linearGradient>
+
+    <!-- Animated Laser Flare Sweep on Hero Name -->
+    <linearGradient id="laser-flare" x1="-40%" y1="0%" x2="140%" y2="0%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="44%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.95"/>
+      <stop offset="53%" stop-color="#00f0ff" stop-opacity="0.75"/>
+      <stop offset="58%" stop-color="#00f0ff" stop-opacity="0"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+      <animate attributeName="x1" values="-120%;120%" dur="4.8s" repeatCount="indefinite"/>
+      <animate attributeName="x2" values="0%;240%" dur="4.8s" repeatCount="indefinite"/>
+    </linearGradient>
+
+    <!-- Ambient Radial Glows -->
+    <radialGradient id="glow-cyan" cx="15%" cy="14%" r="48%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.16"/>
+      <stop offset="60%" stop-color="#00f0ff" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-rose" cx="88%" cy="20%" r="44%">
+      <stop offset="0%" stop-color="#f43f5e" stop-opacity="0.14"/>
+      <stop offset="60%" stop-color="#f43f5e" stop-opacity="0.03"/>
+      <stop offset="100%" stop-color="#f43f5e" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-radar" cx="78%" cy="42%" r="28%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.18"/>
+      <stop offset="48%" stop-color="#10b981" stop-opacity="0.07"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glow-emerald" cx="50%" cy="96%" r="46%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.12"/>
+      <stop offset="65%" stop-color="#10b981" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#10b981" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Radar Sweep Wedge Gradient -->
+    <linearGradient id="sweep-grad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0.34"/>
+      <stop offset="55%" stop-color="#10b981" stop-opacity="0.10"/>
+      <stop offset="100%" stop-color="#00f0ff" stop-opacity="0"/>
+    </linearGradient>
+
+    <!-- Tactical 40x40 Grid Pattern -->
+    <pattern id="tactical-grid" width="40" height="40" patternUnits="userSpaceOnUse">
+      <path d="M 40 0 L 0 0 0 40" fill="none" stroke="#1e293b" stroke-width="0.6" stroke-opacity="0.32"/>
+      <circle cx="0" cy="0" r="0.85" fill="#00f0ff" fill-opacity="0.38"/>
+    </pattern>
+
+    <!-- Cyber Bloom Glow Filter -->
+    <filter id="cyber-bloom" x="-30%" y="-30%" width="160%" height="160%">
+      <feGaussianBlur stdDeviation="2.1" result="blur"/>
+      <feMerge>
+        <feMergeNode in="blur"/>
+        <feMergeNode in="SourceGraphic"/>
+      </feMerge>
+    </filter>
+
+    <clipPath id="card-clip">
+      <rect x="1" y="1" width="998" height="678" rx="20"/>
+    </clipPath>
+    <clipPath id="wave-clip">
+      <rect x="46" y="492" width="908" height="42" rx="6"/>
+    </clipPath>
+
+    <style>
+      .star-t1 { animation: twinkleA 3.6s ease-in-out infinite; }
+      .star-t2 { animation: twinkleB 5.1s ease-in-out infinite; }
+      .star-t3 { animation: twinkleC 6.8s ease-in-out infinite; }
+      @keyframes twinkleA { 0%, 100% { opacity: 0.2; } 50% { opacity: 0.78; } }
+      @keyframes twinkleB { 0%, 100% { opacity: 0.55; } 50% { opacity: 0.14; } }
+      @keyframes twinkleC { 0%, 100% { opacity: 0.18; } 50% { opacity: 0.62; } }
+      .spin-ccw-slow { animation: spinCCW 80s linear infinite; }
+      .spin-cw-med { animation: spinCW 42s linear infinite; }
+      .spin-ccw-inner { animation: spinCCW 26s linear infinite; }
+      .radar-sweep { animation: spinCW 6.4s linear infinite; }
+      @keyframes spinCW { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes spinCCW { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      .wave-a { animation: slideWave 4.2s linear infinite; }
+      .wave-b { animation: slideWave 2.9s linear infinite; }
+      .wave-c { animation: slideWave 5.6s linear infinite; }
+      @keyframes slideWave { from { transform: translateX(0px); } to { transform: translateX(-912px); } }
+    </style>
+  </defs>
+
+  <!-- Clipped Background Layers -->
+  <g clip-path="url(#card-clip)">
+    <rect x="0" y="0" width="1000" height="680" fill="url(#bg-obsidian)"/>
+    <rect x="0" y="0" width="1000" height="680" fill="url(#tactical-grid)"/>
+    <rect x="0" y="0" width="1000" height="680" fill="url(#glow-cyan)"/>
+    <rect x="0" y="0" width="1000" height="680" fill="url(#glow-rose)"/>
+    <rect x="0" y="0" width="1000" height="680" fill="url(#glow-radar)"/>
+    <rect x="0" y="0" width="1000" height="680" fill="url(#glow-emerald)"/>
+    <g class="star-t1"><circle cx="772" cy="526" r="0.7" fill="#00f0ff"/><circle cx="233" cy="200" r="0.75" fill="#f43f5e"/><circle cx="877" cy="597" r="0.8" fill="#e2e8f0"/><circle cx="588" cy="367" r="1.14" fill="#38bdf8"/><circle cx="666" cy="101" r="1.15" fill="#38bdf8"/><circle cx="209" cy="410" r="0.99" fill="#10b981"/><circle cx="536" cy="589" r="1.18" fill="#e2e8f0"/><circle cx="26" cy="602" r="0.85" fill="#38bdf8"/><circle cx="827" cy="190" r="0.95" fill="#f43f5e"/><circle cx="749" cy="228" r="0.74" fill="#00f0ff"/><circle cx="893" cy="293" r="0.99" fill="#e2e8f0"/><circle cx="420" cy="231" r="1.0" fill="#e2e8f0"/><circle cx="159" cy="39" r="1.04" fill="#00f0ff"/><circle cx="78" cy="484" r="0.82" fill="#10b981"/><circle cx="685" cy="310" r="1.01" fill="#e2e8f0"/><circle cx="970" cy="25" r="1.16" fill="#e2e8f0"/></g>
+    <g class="star-t2"><circle cx="864" cy="386" r="0.91" fill="#f43f5e"/><circle cx="361" cy="214" r="0.94" fill="#00f0ff"/><circle cx="60" cy="629" r="0.86" fill="#f43f5e"/><circle cx="973" cy="164" r="1.18" fill="#10b981"/><circle cx="340" cy="617" r="1.19" fill="#f43f5e"/><circle cx="546" cy="266" r="0.81" fill="#e2e8f0"/><circle cx="933" cy="237" r="1.05" fill="#f43f5e"/><circle cx="613" cy="272" r="1.04" fill="#e2e8f0"/><circle cx="195" cy="214" r="0.83" fill="#00f0ff"/><circle cx="547" cy="417" r="1.01" fill="#38bdf8"/><circle cx="491" cy="101" r="1.21" fill="#00f0ff"/><circle cx="598" cy="447" r="1.03" fill="#38bdf8"/><circle cx="464" cy="282" r="1.05" fill="#10b981"/><circle cx="765" cy="382" r="1.35" fill="#00f0ff"/></g>
+    <g class="star-t3"><circle cx="531" cy="358" r="1.01" fill="#f43f5e"/><circle cx="679" cy="34" r="0.76" fill="#e2e8f0"/><circle cx="692" cy="342" r="1.05" fill="#e2e8f0"/><circle cx="687" cy="195" r="0.82" fill="#00f0ff"/><circle cx="558" cy="242" r="0.85" fill="#38bdf8"/><circle cx="245" cy="100" r="0.81" fill="#38bdf8"/><circle cx="917" cy="37" r="0.79" fill="#e2e8f0"/><circle cx="659" cy="187" r="0.87" fill="#00f0ff"/><circle cx="259" cy="460" r="0.76" fill="#10b981"/><circle cx="619" cy="52" r="0.95" fill="#00f0ff"/><circle cx="556" cy="85" r="0.95" fill="#e2e8f0"/><circle cx="328" cy="57" r="1.05" fill="#38bdf8"/></g>
+  </g>
+
+  <!-- Outer Bezel & Inset Hairline -->
+  <rect x="1" y="1" width="998" height="678" rx="20" fill="none" stroke="url(#bezel-grad)" stroke-width="1.4"/>
+  <rect x="8" y="8" width="984" height="664" rx="15" fill="none" stroke="#1e293b" stroke-opacity="0.52" stroke-width="0.9"/>
+
+  <!-- 4 Cyan Corner Crosshairs -->
+  <g stroke="#00f0ff" stroke-opacity="0.72" stroke-width="1.1">
+    <path d="M 18,24 L 30,24 M 24,18 L 24,30"/>
+    <path d="M 970,24 L 982,24 M 976,18 L 976,30"/>
+    <path d="M 18,656 L 30,656 M 24,650 L 24,662"/>
+    <path d="M 970,656 L 982,656 M 976,650 L 976,662"/>
+  </g>
+
+  <!-- Top Telemetry Bar -->
+  <rect x="44" y="29" width="268" height="30" rx="15" fill="#061322" stroke="#113c63" stroke-width="1"/>
+  <circle cx="63" cy="44" r="4" fill="#10b981" filter="url(#cyber-bloom)"/>
+  <circle cx="63" cy="44" r="4" fill="none" stroke="#10b981" stroke-width="1.2">
+    <animate attributeName="r" values="4;9.5;4" dur="1.9s" repeatCount="indefinite"/>
+    <animate attributeName="opacity" values="0.85;0;0.85" dur="1.9s" repeatCount="indefinite"/>
+  </circle>
+  <text x="77" y="48" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="700" letter-spacing="1.5" fill="#38bdf8">SECURITY OPS // TMQ-CORE</text>
+  <text x="956" y="48" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="600" letter-spacing="1.5" fill="#64748b">NODE: VN-UTC+7 · STATUS: ONLINE · ZERO-TRUST READY</text>
+  <line x1="44" y1="78" x2="956" y2="78" stroke="#1e293b" stroke-width="1" stroke-dasharray="4 4"/>
+
+  <!-- Hero Identity Left -->
+  <!-- Geometric Cyber Crest -->
+  <g transform="translate(57, 108)">
+    <polygon points="0,-13 11.3,-6.5 11.3,6.5 0,13 -11.3,6.5 -11.3,-6.5" fill="#061626" stroke="#00f0ff" stroke-width="1.4" filter="url(#cyber-bloom)"/>
+    <polygon points="0,-6 5.2,0 0,6 -5.2,0" fill="#00f0ff" fill-opacity="0.85"/>
+    <circle cx="0" cy="0" r="1.8" fill="#040711"/>
+  </g>
+  <text x="78" y="112" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="12.5" font-weight="800" letter-spacing="2.2" fill="#00f0ff">T M Q A H I H I</text>
+  <text x="234" y="112" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="600" letter-spacing="1.6" fill="#94a3b8">//  CYBERSECURITY · SYSTEMS_ENGINEERING</text>
+
+  <!-- Hero Display Name + Laser Sweep -->
+  <text x="44" y="164" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.2" fill="url(#liquid-titanium)">TÔN MINH QUÂN</text>
+  <text x="44" y="164" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="40" font-weight="900" letter-spacing="3.2" fill="url(#laser-flare)">TÔN MINH QUÂN</text>
+
+  <!-- Subtitle & Tagline (Strictly clear of right radar) -->
+  <text x="44" y="194" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.8" font-weight="700" letter-spacing="1.6" fill="#cbd5e1">CYBERSECURITY RESEARCHER · SYSTEMS &amp; FULL-STACK ARCHITECTURE</text>
+  <text x="44" y="218" font-family="-apple-system, BlinkMacSystemFont, 'SF Pro Display', 'Segoe UI', 'Inter', Roboto, 'Noto Sans', Arial, sans-serif" font-size="11.8" font-style="italic" fill="#64748b">&quot;Hardening systems, auditing attack surfaces &amp; crafting resilient tools.&quot;</text>
+
+  <!-- 3 Numbered Skill Rows -->
+  <!-- Skill Row 01 -->
+  <polygon points="48,257 52,261 48,265 44,261" fill="#f43f5e" filter="url(#cyber-bloom)"/>
+  <text x="60" y="264" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.6" fill="#f43f5e">01 // OFFENSIVE SECURITY &amp; VULNERABILITY RESEARCH</text>
+  <rect x="44" y="274" width="86" height="24" rx="5" fill="#160a14" stroke="#521d30" stroke-width="1"/>
+  <text x="87.0" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#fda4af">Web Pentest</text>
+  <rect x="137" y="274" width="92" height="24" rx="5" fill="#160a14" stroke="#521d30" stroke-width="1"/>
+  <text x="183.0" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#fda4af">API Security</text>
+  <rect x="236" y="274" width="86" height="24" rx="5" fill="#160a14" stroke="#521d30" stroke-width="1"/>
+  <text x="279.0" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#fda4af">Reverse Eng</text>
+  <rect x="329" y="274" width="86" height="24" rx="5" fill="#160a14" stroke="#521d30" stroke-width="1"/>
+  <text x="372.0" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#fda4af">OWASP Audit</text>
+  <rect x="422" y="274" width="86" height="24" rx="5" fill="#160a14" stroke="#521d30" stroke-width="1"/>
+  <text x="465.0" y="289.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#fda4af">Exploit Lab</text>
+
+  <!-- Skill Row 02 -->
+  <polygon points="48,323 52,327 48,331 44,327" fill="#00f0ff" filter="url(#cyber-bloom)"/>
+  <text x="60" y="330" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.6" fill="#38bdf8">02 // DEFENSIVE OPS &amp; NETWORK HARDENING</text>
+  <rect x="44" y="340" width="104" height="24" rx="5" fill="#071426" stroke="#14406b" stroke-width="1"/>
+  <text x="96.0" y="355.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#7dd3fc">Threat Hunting</text>
+  <rect x="155" y="340" width="86" height="24" rx="5" fill="#071426" stroke="#14406b" stroke-width="1"/>
+  <text x="198.0" y="355.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#7dd3fc">SIEM &amp; Logs</text>
+  <rect x="248" y="340" width="80" height="24" rx="5" fill="#071426" stroke="#14406b" stroke-width="1"/>
+  <text x="288.0" y="355.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#7dd3fc">Zero Trust</text>
+  <rect x="335" y="340" width="86" height="24" rx="5" fill="#071426" stroke="#14406b" stroke-width="1"/>
+  <text x="378.0" y="355.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#7dd3fc">Network Sec</text>
+  <rect x="428" y="340" width="111" height="24" rx="5" fill="#071426" stroke="#14406b" stroke-width="1"/>
+  <text x="483.5" y="355.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#7dd3fc">Linux Hardening</text>
+
+  <!-- Skill Row 03 -->
+  <polygon points="48,389 52,393 48,397 44,393" fill="#10b981" filter="url(#cyber-bloom)"/>
+  <text x="60" y="396" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="11" font-weight="800" letter-spacing="1.6" fill="#10b981">03 // SYSTEMS ARCHITECTURE &amp; SECURITY AUTOMATION</text>
+  <rect x="44" y="406" width="104" height="24" rx="5" fill="#061815" stroke="#134e42" stroke-width="1"/>
+  <text x="96.0" y="421.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#a7f3d0">Python / Flask</text>
+  <rect x="155" y="406" width="92" height="24" rx="5" fill="#061815" stroke="#134e42" stroke-width="1"/>
+  <text x="201.0" y="421.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#a7f3d0">Node.js / JS</text>
+  <rect x="254" y="406" width="98" height="24" rx="5" fill="#061815" stroke="#134e42" stroke-width="1"/>
+  <text x="303.0" y="421.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#a7f3d0">Electron Apps</text>
+  <rect x="359" y="406" width="73" height="24" rx="5" fill="#061815" stroke="#134e42" stroke-width="1"/>
+  <text x="395.5" y="421.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#a7f3d0">PHP / Web</text>
+  <rect x="439" y="406" width="104" height="24" rx="5" fill="#061815" stroke="#134e42" stroke-width="1"/>
+  <text x="491.0" y="421.5" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10" font-weight="600" fill="#a7f3d0">Bash &amp; Git Ops</text>
+
+  <!-- Data Bus & Animated Signal Traces -->
+  <!-- Vertical Data Bus & Animated Signal Traces -->
+  <line x1="576" y1="256" x2="576" y2="438" stroke="#1e293b" stroke-width="1.2" stroke-dasharray="3 4"/>
+  <path d="M 576,286 L 598,286 L 616,246 L 664,246" fill="none" stroke="#f43f5e" stroke-opacity="0.22" stroke-width="1.3"/>
+  <path d="M 576,286 L 598,286 L 616,246 L 664,246" fill="none" stroke="#f43f5e" stroke-width="1.8" stroke-dasharray="18 110" stroke-linecap="round" filter="url(#cyber-bloom)">
+    <animate attributeName="stroke-dashoffset" from="128" to="0" dur="2.8s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="576" cy="286" r="4.2" fill="#040711" stroke="#f43f5e" stroke-width="1.6"/>
+  <circle cx="576" cy="286" r="2" fill="#f43f5e" filter="url(#cyber-bloom)"/>
+  <path d="M 576,352 L 620,352 L 644,316 L 672,316" fill="none" stroke="#00f0ff" stroke-opacity="0.22" stroke-width="1.3"/>
+  <path d="M 576,352 L 620,352 L 644,316 L 672,316" fill="none" stroke="#00f0ff" stroke-width="1.8" stroke-dasharray="18 110" stroke-linecap="round" filter="url(#cyber-bloom)">
+    <animate attributeName="stroke-dashoffset" from="128" to="0" dur="3.4s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="576" cy="352" r="4.2" fill="#040711" stroke="#00f0ff" stroke-width="1.6"/>
+  <circle cx="576" cy="352" r="2" fill="#00f0ff" filter="url(#cyber-bloom)"/>
+  <path d="M 576,418 L 632,418 L 668,368 L 702,368" fill="none" stroke="#10b981" stroke-opacity="0.22" stroke-width="1.3"/>
+  <path d="M 576,418 L 632,418 L 668,368 L 702,368" fill="none" stroke="#10b981" stroke-width="1.8" stroke-dasharray="18 110" stroke-linecap="round" filter="url(#cyber-bloom)">
+    <animate attributeName="stroke-dashoffset" from="128" to="0" dur="4.0s" repeatCount="indefinite"/>
+  </path>
+  <circle cx="576" cy="418" r="4.2" fill="#040711" stroke="#10b981" stroke-width="1.6"/>
+  <circle cx="576" cy="418" r="2" fill="#10b981" filter="url(#cyber-bloom)"/>
+
+  <!-- Right Tactical Radar HUD -->
+  <g transform="translate(784, 282)">
+    <!-- Subtle Crosshair Axes -->
+    <line x1="-142" y1="0" x2="142" y2="0" stroke="#1e293b" stroke-opacity="0.65" stroke-width="0.8" stroke-dasharray="3 4"/>
+    <line x1="0" y1="-142" x2="0" y2="142" stroke="#1e293b" stroke-opacity="0.65" stroke-width="0.8" stroke-dasharray="3 4"/>
+
+    <!-- Rotating Outer Calibration Ring -->
+    <g class="spin-ccw-slow">
+      <circle cx="0" cy="0" r="132" fill="none" stroke="#1e293b" stroke-width="1" stroke-dasharray="6 4"/>
+      <line x1="124.0" y1="0.0" x2="132.0" y2="0.0" stroke="#00f0ff" stroke-width="1.4"/>
+      <line x1="124.6" y1="33.4" x2="127.5" y2="34.2" stroke="#334155" stroke-width="0.9"/>
+      <line x1="111.7" y1="64.5" x2="114.3" y2="66.0" stroke="#334155" stroke-width="0.9"/>
+      <line x1="89.8" y1="89.8" x2="93.3" y2="93.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="64.5" y1="111.7" x2="66.0" y2="114.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="33.4" y1="124.6" x2="34.2" y2="127.5" stroke="#334155" stroke-width="0.9"/>
+      <line x1="0.0" y1="124.0" x2="0.0" y2="132.0" stroke="#00f0ff" stroke-width="1.4"/>
+      <line x1="-33.4" y1="124.6" x2="-34.2" y2="127.5" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-64.5" y1="111.7" x2="-66.0" y2="114.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-89.8" y1="89.8" x2="-93.3" y2="93.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-111.7" y1="64.5" x2="-114.3" y2="66.0" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-124.6" y1="33.4" x2="-127.5" y2="34.2" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-124.0" y1="0.0" x2="-132.0" y2="0.0" stroke="#00f0ff" stroke-width="1.4"/>
+      <line x1="-124.6" y1="-33.4" x2="-127.5" y2="-34.2" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-111.7" y1="-64.5" x2="-114.3" y2="-66.0" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-89.8" y1="-89.8" x2="-93.3" y2="-93.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-64.5" y1="-111.7" x2="-66.0" y2="-114.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-33.4" y1="-124.6" x2="-34.2" y2="-127.5" stroke="#334155" stroke-width="0.9"/>
+      <line x1="-0.0" y1="-124.0" x2="-0.0" y2="-132.0" stroke="#00f0ff" stroke-width="1.4"/>
+      <line x1="33.4" y1="-124.6" x2="34.2" y2="-127.5" stroke="#334155" stroke-width="0.9"/>
+      <line x1="64.5" y1="-111.7" x2="66.0" y2="-114.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="89.8" y1="-89.8" x2="93.3" y2="-93.3" stroke="#334155" stroke-width="0.9"/>
+      <line x1="111.7" y1="-64.5" x2="114.3" y2="-66.0" stroke="#334155" stroke-width="0.9"/>
+      <line x1="124.6" y1="-33.4" x2="127.5" y2="-34.2" stroke="#334155" stroke-width="0.9"/>
+    </g>
+
+    <!-- Rotating Mid Tactical Ring -->
+    <g class="spin-cw-med">
+      <circle cx="0" cy="0" r="102" fill="none" stroke="#00f0ff" stroke-opacity="0.24" stroke-width="1" stroke-dasharray="14 8 3 8"/>
+      <circle cx="0" cy="0" r="82" fill="none" stroke="#334155" stroke-opacity="0.55" stroke-width="0.9" stroke-dasharray="2 5"/>
+    </g>
+
+    <!-- Animated Radar Sweep Wedge -->
+    <g class="radar-sweep">
+      <path d="M 0,0 L 0,-102 A 102,102 0 0,1 88.3,-51 Z" fill="url(#sweep-grad)"/>
+      <line x1="0" y1="0" x2="0" y2="-102" stroke="#00f0ff" stroke-width="1.5" stroke-opacity="0.85" filter="url(#cyber-bloom)"/>
+    </g>
+
+    <!-- Glowing Inner Orbital Core Rings -->
+    <circle cx="0" cy="0" r="62" fill="#04111f" fill-opacity="0.55" stroke="#00f0ff" stroke-width="1.6" filter="url(#cyber-bloom)"/>
+    <g class="spin-ccw-inner">
+      <circle cx="0" cy="0" r="44" fill="none" stroke="#10b981" stroke-opacity="0.68" stroke-width="1.1" stroke-dasharray="8 5"/>
+    </g>
+    <circle cx="0" cy="0" r="24" fill="none" stroke="#00f0ff" stroke-opacity="0.38" stroke-width="0.9"/>
+
+    <!-- Inner Ring Micro Labels -->
+    <text x="0" y="-49" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5" font-weight="700" fill="#7dd3fc">SEC-0</text>
+    <text x="48" y="3" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5" font-weight="700" fill="#7dd3fc">R1</text>
+    <text x="0" y="56" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5" font-weight="700" fill="#7dd3fc">SYS-2</text>
+    <text x="-48" y="3" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="7.5" font-weight="700" fill="#7dd3fc">R3</text>
+
+    <!-- Core Center Node -->
+    <circle cx="0" cy="0" r="5" fill="#00f0ff" filter="url(#cyber-bloom)"/>
+    <circle cx="0" cy="0" r="5" fill="none" stroke="#00f0ff" stroke-width="1.2">
+      <animate attributeName="r" values="5;16;5" dur="2.4s" repeatCount="indefinite"/>
+      <animate attributeName="opacity" values="0.8;0;0.8" dur="2.4s" repeatCount="indefinite"/>
+    </circle>
+
+    <!-- Cardinal Telemetry Markers -->
+    <text x="0" y="-140" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="700" letter-spacing="1.2" fill="#00f0ff">000° SECTOR_ALPHA</text>
+    <text x="0" y="148" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8.5" font-weight="600" letter-spacing="1.2" fill="#64748b">180° NADIR</text>
+    <text x="-140" y="3" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="600" fill="#64748b">270°</text>
+    <text x="140" y="3" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="600" fill="#64748b">090°</text>
+
+    <!-- 3 Tactical Radar Blips -->
+    <g>
+      <circle cx="-88" cy="-42" r="3.6" fill="#00f0ff" filter="url(#cyber-bloom)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.2s" repeatCount="indefinite"/>
+      </circle>
+      <text x="-96" y="-46" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700" fill="#7dd3fc">SEC_PROBE</text>
+    </g>
+    <g>
+      <circle cx="86" cy="32" r="3.8" fill="#f43f5e" filter="url(#cyber-bloom)">
+        <animate attributeName="opacity" values="1;0.3;1" dur="1.7s" repeatCount="indefinite"/>
+      </circle>
+      <text x="95" y="35" text-anchor="start" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700" fill="#fda4af">AUTH_AUDIT</text>
+    </g>
+    <g>
+      <circle cx="-18" cy="100" r="3.6" fill="#10b981" filter="url(#cyber-bloom)">
+        <animate attributeName="opacity" values="1;0.35;1" dur="2.6s" repeatCount="indefinite"/>
+      </circle>
+      <text x="-10" y="114" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="8" font-weight="700" fill="#6ee7b7">NET_GUARD</text>
+    </g>
+  </g>
+
+  <!-- Live Telemetry Oscilloscope Strip -->
+  <rect x="44" y="460" width="912" height="76" rx="10" fill="#030713" stroke="#162844" stroke-width="1"/>
+  <text x="60" y="480" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.5" fill="#38bdf8">LIVE TELEMETRY // KERNEL &amp; PACKET MONITOR · ZERO-TRUST ACTIVE</text>
+  <text x="940" y="480" text-anchor="end" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="700" letter-spacing="1.4" fill="#10b981">ENTROPY: 7.984 · AES-256-GCM · ACTIVE</text>
+  <line x1="60" y1="489" x2="940" y2="489" stroke="#0f1f38" stroke-width="0.9"/>
+
+  <g clip-path="url(#wave-clip)">
+    <line x1="46" y1="513" x2="954" y2="513" stroke="#0f1f38" stroke-width="0.8" stroke-dasharray="4 4"/>
+    <g class="wave-c">
+      <path d="M 0,517.3 L 12,516.2 L 24,515.1 L 36,514.0 L 48,513.0 L 60,512.1 L 72,511.5 L 84,511.0 L 96,510.8 L 108,510.8 L 120,511.0 L 132,511.3 L 144,511.8 L 156,512.3 L 168,512.9 L 180,513.6 L 192,514.2 L 204,514.9 L 216,515.5 L 228,516.1 L 240,516.5 L 252,516.9 L 264,517.1 L 276,517.2 L 288,517.0 L 300,516.7 L 312,516.1 L 324,515.3 L 336,514.3 L 348,513.3 L 360,512.1 L 372,511.0 L 384,510.0 L 396,509.2 L 408,508.7 L 420,508.5 L 432,508.6 L 444,509.2 L 456,510.0 L 468,511.2 L 480,512.5 L 492,514.0 L 504,515.5 L 516,516.8 L 528,518.0 L 540,518.9 L 552,519.4 L 564,519.5 L 576,519.3 L 588,518.8 L 600,518.0 L 612,517.0 L 624,515.9 L 636,514.7 L 648,513.6 L 660,512.7 L 672,511.9 L 684,511.3 L 696,511.0 L 708,510.8 L 720,510.9 L 732,511.1 L 744,511.5 L 756,512.0 L 768,512.5 L 780,513.1 L 792,513.8 L 804,514.4 L 816,515.1 L 828,515.7 L 840,516.2 L 852,516.7 L 864,517.0 L 876,517.2 L 888,517.2 L 900,516.9 L 912,516.5 L 924,515.9 L 936,515.0 L 948,514.0 L 960,512.9 L 972,511.7 L 984,510.7 L 996,509.7 L 1008,509.0 L 1020,508.6 L 1032,508.5 L 1044,508.8 L 1056,509.4 L 1068,510.4 L 1080,511.6 L 1092,513.0 L 1104,514.5 L 1116,516.0 L 1128,517.3 L 1140,518.3 L 1152,519.1 L 1164,519.5 L 1176,519.5 L 1188,519.2 L 1200,518.5 L 1212,517.7 L 1224,516.6 L 1236,515.5 L 1248,514.4 L 1260,513.3 L 1272,512.4 L 1284,511.7 L 1296,511.2 L 1308,510.9 L 1320,510.8 L 1332,510.9 L 1344,511.2 L 1356,511.6 L 1368,512.1 L 1380,512.7 L 1392,513.4 L 1404,514.0 L 1416,514.7 L 1428,515.3 L 1440,515.9 L 1452,516.4 L 1464,516.8 L 1476,517.1 L 1488,517.2 L 1500,517.1 L 1512,516.8 L 1524,516.3 L 1536,515.6 L 1548,514.7 L 1560,513.6 L 1572,512.5 L 1584,511.4 L 1596,510.3 L 1608,509.4 L 1620,508.8 L 1632,508.5 L 1644,508.5 L 1656,508.9 L 1668,509.7 L 1680,510.8 L 1692,512.1 L 1704,513.5 L 1716,515.0 L 1728,516.4 L 1740,517.6 L 1752,518.6 L 1764,519.2 L 1776,519.5 L 1788,519.4 L 1800,519.0 L 1812,518.3 L 1824,517.3" fill="none" stroke="#f43f5e" stroke-opacity="0.6" stroke-width="1.2" stroke-dasharray="6 4"/>
+    </g>
+    <g class="wave-b">
+      <path d="M 0,522.3 L 12,522.0 L 24,520.0 L 36,517.1 L 48,514.2 L 60,512.0 L 72,510.9 L 84,510.9 L 96,511.8 L 108,513.2 L 120,514.9 L 132,516.6 L 144,518.1 L 156,519.1 L 168,519.2 L 180,518.2 L 192,516.0 L 204,513.2 L 216,510.2 L 228,508.1 L 240,507.7 L 252,509.1 L 264,512.2 L 276,516.1 L 288,519.7 L 300,521.9 L 312,522.3 L 324,520.8 L 336,518.1 L 348,515.1 L 360,512.6 L 372,511.1 L 384,510.8 L 396,511.4 L 408,512.7 L 420,514.3 L 432,516.1 L 444,517.7 L 456,518.8 L 468,519.3 L 480,518.6 L 492,516.9 L 504,514.2 L 516,511.1 L 528,508.7 L 540,507.6 L 552,508.4 L 564,511.1 L 576,514.8 L 588,518.6 L 600,521.4 L 612,522.4 L 624,521.5 L 636,519.1 L 648,516.1 L 660,513.4 L 672,511.5 L 684,510.8 L 696,511.1 L 708,512.2 L 720,513.8 L 732,515.5 L 744,517.2 L 756,518.5 L 768,519.2 L 780,519.0 L 792,517.6 L 804,515.1 L 816,512.1 L 828,509.4 L 840,507.8 L 852,508.0 L 864,510.0 L 876,513.5 L 888,517.4 L 900,520.6 L 912,522.3 L 924,522.0 L 936,520.0 L 948,517.1 L 960,514.2 L 972,512.0 L 984,510.9 L 996,510.9 L 1008,511.8 L 1020,513.2 L 1032,514.9 L 1044,516.6 L 1056,518.1 L 1068,519.1 L 1080,519.2 L 1092,518.2 L 1104,516.0 L 1116,513.2 L 1128,510.2 L 1140,508.1 L 1152,507.7 L 1164,509.1 L 1176,512.2 L 1188,516.1 L 1200,519.7 L 1212,521.9 L 1224,522.3 L 1236,520.8 L 1248,518.1 L 1260,515.1 L 1272,512.6 L 1284,511.1 L 1296,510.8 L 1308,511.4 L 1320,512.7 L 1332,514.3 L 1344,516.1 L 1356,517.7 L 1368,518.8 L 1380,519.3 L 1392,518.6 L 1404,516.9 L 1416,514.2 L 1428,511.1 L 1440,508.7 L 1452,507.6 L 1464,508.4 L 1476,511.1 L 1488,514.8 L 1500,518.6 L 1512,521.4 L 1524,522.4 L 1536,521.5 L 1548,519.1 L 1560,516.1 L 1572,513.4 L 1584,511.5 L 1596,510.8 L 1608,511.1 L 1620,512.2 L 1632,513.8 L 1644,515.5 L 1656,517.2 L 1668,518.5 L 1680,519.2 L 1692,519.0 L 1704,517.6 L 1716,515.1 L 1728,512.1 L 1740,509.4 L 1752,507.8 L 1764,508.0 L 1776,510.0 L 1788,513.5 L 1800,517.4 L 1812,520.6 L 1824,522.3" fill="none" stroke="#10b981" stroke-opacity="0.72" stroke-width="1.4"/>
+    </g>
+    <g class="wave-a">
+      <path d="M 0,513.0 L 12,516.7 L 24,520.0 L 36,522.3 L 48,523.5 L 60,523.4 L 72,522.2 L 84,520.0 L 96,517.3 L 108,514.4 L 120,511.7 L 132,509.4 L 144,507.9 L 156,507.0 L 168,506.9 L 180,507.4 L 192,508.4 L 204,509.8 L 216,511.3 L 228,513.0 L 240,514.7 L 252,516.2 L 264,517.6 L 276,518.6 L 288,519.1 L 300,519.0 L 312,518.1 L 324,516.6 L 336,514.3 L 348,511.6 L 360,508.7 L 372,506.0 L 384,503.8 L 396,502.6 L 408,502.5 L 420,503.7 L 432,506.0 L 444,509.3 L 456,513.0 L 468,516.7 L 480,520.0 L 492,522.3 L 504,523.5 L 516,523.4 L 528,522.2 L 540,520.0 L 552,517.3 L 564,514.4 L 576,511.7 L 588,509.4 L 600,507.9 L 612,507.0 L 624,506.9 L 636,507.4 L 648,508.4 L 660,509.8 L 672,511.3 L 684,513.0 L 696,514.7 L 708,516.2 L 720,517.6 L 732,518.6 L 744,519.1 L 756,519.0 L 768,518.1 L 780,516.6 L 792,514.3 L 804,511.6 L 816,508.7 L 828,506.0 L 840,503.8 L 852,502.6 L 864,502.5 L 876,503.7 L 888,506.0 L 900,509.3 L 912,513.0 L 924,516.7 L 936,520.0 L 948,522.3 L 960,523.5 L 972,523.4 L 984,522.2 L 996,520.0 L 1008,517.3 L 1020,514.4 L 1032,511.7 L 1044,509.4 L 1056,507.9 L 1068,507.0 L 1080,506.9 L 1092,507.4 L 1104,508.4 L 1116,509.8 L 1128,511.3 L 1140,513.0 L 1152,514.7 L 1164,516.2 L 1176,517.6 L 1188,518.6 L 1200,519.1 L 1212,519.0 L 1224,518.1 L 1236,516.6 L 1248,514.3 L 1260,511.6 L 1272,508.7 L 1284,506.0 L 1296,503.8 L 1308,502.6 L 1320,502.5 L 1332,503.7 L 1344,506.0 L 1356,509.3 L 1368,513.0 L 1380,516.7 L 1392,520.0 L 1404,522.3 L 1416,523.5 L 1428,523.4 L 1440,522.2 L 1452,520.0 L 1464,517.3 L 1476,514.4 L 1488,511.7 L 1500,509.4 L 1512,507.9 L 1524,507.0 L 1536,506.9 L 1548,507.4 L 1560,508.4 L 1572,509.8 L 1584,511.3 L 1596,513.0 L 1608,514.7 L 1620,516.2 L 1632,517.6 L 1644,518.6 L 1656,519.1 L 1668,519.0 L 1680,518.1 L 1692,516.6 L 1704,514.3 L 1716,511.6 L 1728,508.7 L 1740,506.0 L 1752,503.8 L 1764,502.6 L 1776,502.5 L 1788,503.7 L 1800,506.0 L 1812,509.3 L 1824,513.0" fill="none" stroke="#00f0ff" stroke-width="1.8" filter="url(#cyber-bloom)"/>
+    </g>
+  </g>
+
+  <!-- Bottom Floating Glass Contact Dock -->
+  <rect x="44" y="556" width="912" height="54" rx="27" fill="url(#dock-bg)" stroke="url(#dock-border)" stroke-width="1.1"/>
+  <rect x="58" y="566" width="196" height="34" rx="17" fill="#081226" stroke="rgba(0,240,255,0.35)" stroke-width="1"/>
+  <circle cx="76" cy="583" r="3.5" fill="#00f0ff" filter="url(#cyber-bloom)"/>
+  <text x="87" y="586.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">github.com/tmqahihi</text>
+  <rect x="266" y="566" width="160" height="34" rx="17" fill="#081226" stroke="rgba(16,185,129,0.35)" stroke-width="1"/>
+  <circle cx="284" cy="583" r="3.5" fill="#10b981" filter="url(#cyber-bloom)"/>
+  <text x="295" y="586.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">PORTFOLIO</text>
+  <rect x="438" y="566" width="160" height="34" rx="17" fill="#081226" stroke="rgba(56,189,248,0.35)" stroke-width="1"/>
+  <circle cx="456" cy="583" r="3.5" fill="#38bdf8" filter="url(#cyber-bloom)"/>
+  <text x="467" y="586.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">EMAIL</text>
+  <rect x="610" y="566" width="160" height="34" rx="17" fill="#081226" stroke="rgba(129,140,248,0.35)" stroke-width="1"/>
+  <circle cx="628" cy="583" r="3.5" fill="#818cf8" filter="url(#cyber-bloom)"/>
+  <text x="639" y="586.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">TELEGRAM</text>
+  <rect x="782" y="566" width="160" height="34" rx="17" fill="#081226" stroke="rgba(244,63,94,0.35)" stroke-width="1"/>
+  <circle cx="800" cy="583" r="3.5" fill="#f43f5e" filter="url(#cyber-bloom)"/>
+  <text x="811" y="586.5" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="10.2" font-weight="700" letter-spacing="0.8" fill="#e2e8f0">FACEBOOK</text>
+
+  <!-- Spec Footer -->
+  <text x="500" y="644" text-anchor="middle" font-family="'JetBrains Mono', 'Fira Code', ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, monospace" font-size="9.5" font-weight="600" letter-spacing="2.2" fill="#475569">SOVEREIGN CYBERDECK ARCHITECTURE · TMQAHIHI SECURITY NODE · ZERO-TRUST READY © 2026</text>
+</svg>

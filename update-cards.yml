@@ -1,0 +1,45 @@
+name: Sync Sovereign Cyberdeck Profile
+
+on:
+  schedule:
+    - cron: "0 */12 * * *"
+  workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - "profile.config.json"
+      - ".github/scripts/generate_cards.py"
+
+permissions:
+  contents: write
+
+jobs:
+  sync-cards:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Regenerate Cyberdeck SVGs & Sync Profile
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 .github/scripts/generate_cards.py --sync-all
+
+      - name: Commit & Push Updated Profile Assets
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add assets/header.svg assets/telemetry.svg assets/featured.svg README.md .well-known/security.txt
+          if ! git diff --cached --quiet; then
+            git commit -m "chore(telemetry): sync Sovereign Cyberdeck HUD"
+            git push
+          else
+            echo "No profile asset changes to commit."
+          fi

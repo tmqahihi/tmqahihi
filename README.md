@@ -1,145 +1,46 @@
 <!-- ════════════════════════════════════════════════════════════════ -->
-<!-- tmqahihi · TÔN MINH QUÂN · Cybersecurity Researcher        -->
-<!-- Theme: NEON CYBERDECK · terminal aesthetic                       -->
+<!-- tmqahihi · TÔN MINH QUÂN · Sovereign Cyberdeck Profile      -->
+<!-- Edit profile.config.json to update links, skills & bio anytime   -->
 <!-- ════════════════════════════════════════════════════════════════ -->
 
 <div align="center">
-  <img src="assets/header.svg" width="100%" alt="tmqahihi — Tôn Minh Quân — Cybersecurity Researcher"/>
+  <img src="assets/header.svg" width="100%" alt="TÔN MINH QUÂN (tmqahihi) — Sovereign Cyberdeck Architecture"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/about.svg" width="100%" alt="About — whoami"/>
+  <img src="assets/telemetry.svg" width="100%" alt="TMQAHIHI Live GitHub Telemetry HUD"/>
 </div>
 
 <br/>
 
 <div align="center">
-  <img src="assets/projects.svg" width="100%" alt="Featured Projects"/>
+  <img src="assets/featured.svg" width="100%" alt="TMQAHIHI Flagship Public Repositories Showcase"/>
 </div>
 
-<br/>
-
-<div align="center">
-  <img src="assets/arsenal.svg" width="100%" alt="Arsenal · Stack"/>
-</div>
-
-<br/>
-
-<!-- ─── TELEMETRY / DETECTION RADAR ────────────────────────────── -->
-
-<div align="center">
-  <img src="assets/radar.svg" width="100%" alt="Telemetry · Detection Radar"/>
-</div>
-
-<br/>
-
-<!-- ─── STATS ──────────────────────────────────────────────────── -->
-
-<div align="center">
-  <img src="assets/stats.svg" width="100%" alt="MOD-05 · Git Log — stars 85 · repos 6 · followers 28 · top languages: JavaScript, TypeScript, Python"/>
-</div>
-
-<br/>
-
-<!-- ─── LAB RIG & THREAT INFRASTRUCTURE ────────────────────────── -->
-
-<div align="center">
-  <img src="assets/lab.svg" width="100%" alt="MOD-06 · Lab Rig & Dispatch — Isolated Sandboxes · Reverse Engineering · Dynamic Telemetry · Crypto Assurance"/>
-</div>
-
-<br/>
-
-<!-- ─── CONTRIBUTION STREAM ────────────────────────────────────── -->
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tmqahihi/tmqahihi/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/tmqahihi/tmqahihi/output/github-snake.svg">
-    <img alt="Contribution Snake" src="https://raw.githubusercontent.com/tmqahihi/tmqahihi/output/github-snake-dark.svg" width="100%">
-  </picture>
+  <a href="https://github.com/tmqahihi/dochotmail"><img src="https://img.shields.io/badge/dochotmail-ELECTRON_WEB-040711?style=for-the-badge&logo=electron&logoColor=00f0ff&labelColor=070d1b" alt="dochotmail"/></a>
+  <a href="https://github.com/tmqahihi/animal-ai"><img src="https://img.shields.io/badge/animal--ai-AI_FLASK-040711?style=for-the-badge&logo=flask&logoColor=10b981&labelColor=070d1b" alt="animal-ai"/></a>
+  <a href="https://github.com/tmqahihi/thweb"><img src="https://img.shields.io/badge/thweb-PHP_LABS-040711?style=for-the-badge&logo=php&logoColor=818cf8&labelColor=070d1b" alt="thweb"/></a>
+  <a href="https://github.com/tmqahihi/th-lap-trinh-web"><img src="https://img.shields.io/badge/th--lap--trinh--web-WEB_CORE-040711?style=for-the-badge&logo=php&logoColor=a855f7&labelColor=070d1b" alt="th-lap-trinh-web"/></a>
+  <a href="https://github.com/tmqahihi/bai02-website"><img src="https://img.shields.io/badge/bai02--website-UI_FRONTEND-040711?style=for-the-badge&logo=html5&logoColor=f43f5e&labelColor=070d1b" alt="bai02-website"/></a>
+  <a href="https://github.com/tmqahihi/ThiCK"><img src="https://img.shields.io/badge/ThiCK-CAPSTONE-040711?style=for-the-badge&logo=git&logoColor=f59e0b&labelColor=070d1b" alt="ThiCK"/></a>
 </p>
-<!-- ─── RESEARCH DISPATCHES ────────────────────────────────────── -->
-
-<div align="center">
-  <code>tmqahihi@sec:~$ cat /var/log/dispatches.log --tail=4</code>
-</div>
 
 <br/>
 
 <div align="center">
-<!-- RESEARCH-DISPATCH:START -->
-<pre><code>[DISPATCH 01] CVE/RESEARCH  :: Windows Internals & Direct Syscall Evasion (Halo/Tartarus Gate)
-[DISPATCH 02] MEM-FORENSICS :: Patchless VEH Blinding & Hardware Breakpoints (DR0-DR3)
-[DISPATCH 03] LAB-TELEMETRY :: Autonomous Zero-Residual Malware Triage Pipeline (FlareVM)
-[DISPATCH 04] DEFENSE-OPSEC :: Synthetic Call Stack Spoofing & Return Address Camouflage</code></pre>
-<sub><i>Telemetry refreshed automatically via GitHub Actions Pipeline (2026-12-04 00:48 UTC)</i></sub>
-<!-- RESEARCH-DISPATCH:END -->
+  <img src="assets/snake.svg" width="100%" alt="TMQAHIHI Cyberdeck Contribution Graph Snake"/>
 </div>
 
 <br/>
 
-<!-- ─── CLASSIFIED DOSSIER // INTERACTIVE TERMINAL ───────────── -->
-
-<div align="center">
-  <details>
-    <summary><code><b>[+] tmqahihi@sec:~$ gpg --decrypt ./classified_dossier.asc</b></code> <i>(Click to decrypt lab specs &amp; security assurance)</i></summary>
-    <br/>
-    <div align="left">
-      <pre><code>╔═══════════════════════════════════════════════════════════════════════════╗
-║ [CLASSIFIED] THREAT RESEARCH &amp; ANALYSIS LAB SPECIFICATIONS                ║
-╠═══════════════════════════════════════════════════════════════════════════╣
-║ [+] Hypervisors   : Proxmox VE · VMware Workstation Pro · Bare Metal Type1║
-║ [+] Analysis OS   : FlareVM (Win11 Ent) · REMnux v7 · Arch Linux Hardened ║
-║ [+] Static/RE     : IDA Pro · Ghidra · Binary Ninja · PE-bear · CAPA      ║
-║ [+] Dynamic/Debug : x64dbg · WinDbg Preview · Frida DBI · Process Hacker 2║
-║ [+] Network Intel : Wireshark · Burp Suite Professional · Zeek IDS        ║
-║ [+] Cryptography  : PGP Fingerprint: 9F8A 4E21 7B0C 3D88 1A2E 5F90 (4096R)║
-║ [+] Security RFC  : RFC 9116 Vulnerability Disclosure Compliant           ║
-║ [+] Policy Link   : github.com/tmqahihi/tmqahihi/.well-known/blob/main/security.txt║
-╚═══════════════════════════════════════════════════════════════════════════╝</code></pre>
-    </div>
-  </details>
-</div>
-
-<br/>
-
-<!-- ─── CONNECT ────────────────────────────────────────────────── -->
-
-<div align="center">
-  <code>tmqahihi@sec:~$ ./connect.sh</code>
-</div>
-
-<br/>
-
-<div align="center">
-  <a href="">
-    <img src="https://img.shields.io/badge/ProtonMail-0d1117?style=for-the-badge&logo=protonmail&logoColor=22d3ee&labelColor=0d1117" alt="ProtonMail"/>
-  </a>
-  <a href="https://TonMinhQuan.software/">
-    <img src="https://img.shields.io/badge/Website-0d1117?style=for-the-badge&logo=hugo&logoColor=22d3ee&labelColor=0d1117" alt="Website"/>
-  </a>
-  <a href="https://github.com/tmqahihi">
-    <img src="https://img.shields.io/badge/GitHub-0d1117?style=for-the-badge&logo=github&logoColor=22d3ee&labelColor=0d1117" alt="GitHub"/>
-  </a>
-  <a href="https://github.com/tmqahihi/tmqahihi/blob/main/.well-known/security.txt">
-    <img src="https://img.shields.io/badge/Security.txt-RFC_9116-0d1117?style=for-the-badge&logo=shield&logoColor=22d3ee&labelColor=0d1117" alt="Security.txt"/>
-  </a>
-  <a href="https://github.com/tmqahihi.gpg">
-    <img src="https://img.shields.io/badge/PGP_Key-4096R-0d1117?style=for-the-badge&logo=gnupg&logoColor=22d3ee&labelColor=0d1117" alt="PGP Key"/>
-  </a>
-  <br/><br/>
-  <a href="https://t.me/TonMinhQuan">
-    <img src="https://img.shields.io/badge/Telegram-0d1117?style=for-the-badge&logo=telegram&logoColor=22d3ee&labelColor=0d1117" alt="Telegram"/>
-  </a>
-  <a href="https://linkedin.com/in/tmqahihi">
-    <img src="https://img.shields.io/badge/LinkedIn-0d1117?style=for-the-badge&logo=linkedin&logoColor=22d3ee&labelColor=0d1117" alt="LinkedIn"/>
-  </a>
-  <img src="https://hits.sh/github.com/tmqahihi.svg?style=for-the-badge&label=VISITORS&color=22d3ee&labelColor=0d1117" alt="Profile Views"/>
-</div>
-
-<br/>
-
-<div align="center">
-  <img src="assets/footer.svg" width="100%" alt="Understand · Detect · Defend"/>
-</div>
+<!-- TODO: Cập nhật các link Portfolio, Email, Telegram, Facebook thật của bạn trong profile.config.json hoặc trực tiếp bên dưới -->
+<p align="center">
+  <a href="https://github.com/tmqahihi"><img src="https://img.shields.io/badge/GITHUB-@tmqahihi-040711?style=for-the-badge&logo=github&logoColor=00f0ff&labelColor=070d1b" alt="GITHUB"/></a>
+  <a href="https://tmqahihi.github.io"><img src="https://img.shields.io/badge/PORTFOLIO-tmqahihi.github.io-040711?style=for-the-badge&logo=githubpages&logoColor=10b981&labelColor=070d1b" alt="PORTFOLIO"/></a>
+  <a href="mailto:your-email@example.com"><img src="https://img.shields.io/badge/EMAIL-your--email@example.com-040711?style=for-the-badge&logo=protonmail&logoColor=38bdf8&labelColor=070d1b" alt="EMAIL"/></a>
+  <a href="https://t.me/your_telegram"><img src="https://img.shields.io/badge/TELEGRAM-@your__telegram-040711?style=for-the-badge&logo=telegram&logoColor=818cf8&labelColor=070d1b" alt="TELEGRAM"/></a>
+  <a href="https://www.facebook.com/your.facebook"><img src="https://img.shields.io/badge/FACEBOOK-your.facebook-040711?style=for-the-badge&logo=facebook&logoColor=f43f5e&labelColor=070d1b" alt="FACEBOOK"/></a>
+</p>

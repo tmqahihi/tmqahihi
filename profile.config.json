@@ -1,0 +1,174 @@
+{
+  "username": "tmqahihi",
+  "display_name": "TÔN MINH QUÂN",
+  "handle_spaced": "T M Q A H I H I",
+  "handle_tag": "CYBERSECURITY · SYSTEMS_ENGINEERING",
+  "status_badge": "SECURITY OPS // TMQ-CORE",
+  "clearance_line": "NODE: VN-UTC+7 · STATUS: ONLINE · ZERO-TRUST READY",
+  "subtitle": "CYBERSECURITY RESEARCHER · SYSTEMS & FULL-STACK ARCHITECTURE",
+  "tagline": "\"Hardening systems, auditing attack surfaces & crafting resilient tools.\"",
+  "footer_spec": "SOVEREIGN CYBERDECK ARCHITECTURE · TMQAHIHI SECURITY NODE · ZERO-TRUST READY © 2026",
+  "active_since": 2023,
+  "skills": [
+    {
+      "index": "01",
+      "title": "OFFENSIVE SECURITY & VULNERABILITY RESEARCH",
+      "accent": "rose",
+      "tags": [
+        "Web Pentest",
+        "API Security",
+        "Reverse Eng",
+        "OWASP Audit",
+        "Exploit Lab"
+      ]
+    },
+    {
+      "index": "02",
+      "title": "DEFENSIVE OPS & NETWORK HARDENING",
+      "accent": "cyan",
+      "tags": [
+        "Threat Hunting",
+        "SIEM & Logs",
+        "Zero Trust",
+        "Network Sec",
+        "Linux Hardening"
+      ]
+    },
+    {
+      "index": "03",
+      "title": "SYSTEMS ARCHITECTURE & SECURITY AUTOMATION",
+      "accent": "emerald",
+      "tags": [
+        "Python / Flask",
+        "Node.js / JS",
+        "Electron Apps",
+        "PHP / Web",
+        "Bash & Git Ops"
+      ]
+    }
+  ],
+  "contacts": {
+    "github": {
+      "label": "github.com/tmqahihi",
+      "badge_label": "GITHUB",
+      "badge_value": "@tmqahihi",
+      "url": "https://github.com/tmqahihi",
+      "logo": "github",
+      "color": "00f0ff"
+    },
+    "portfolio": {
+      "label": "PORTFOLIO",
+      "badge_label": "PORTFOLIO",
+      "badge_value": "tmqahihi.github.io",
+      "url": "https://tmqahihi.github.io",
+      "logo": "githubpages",
+      "color": "10b981"
+    },
+    "email": {
+      "label": "EMAIL",
+      "badge_label": "EMAIL",
+      "badge_value": "your--email@example.com",
+      "url": "mailto:your-email@example.com",
+      "logo": "protonmail",
+      "color": "38bdf8"
+    },
+    "telegram": {
+      "label": "TELEGRAM",
+      "badge_label": "TELEGRAM",
+      "badge_value": "@your__telegram",
+      "url": "https://t.me/your_telegram",
+      "logo": "telegram",
+      "color": "818cf8"
+    },
+    "facebook": {
+      "label": "FACEBOOK",
+      "badge_label": "FACEBOOK",
+      "badge_value": "your.facebook",
+      "url": "https://www.facebook.com/your.facebook",
+      "logo": "facebook",
+      "color": "f43f5e"
+    }
+  },
+  "featured_repos": [
+    {
+      "name": "dochotmail",
+      "badge": "ELECTRON · WEB",
+      "line1": "Hotmail/Outlook Graph OTP reader & 2FA TOTP",
+      "line2": "Node.js · Express · Electron · Railway",
+      "language": "JavaScript",
+      "accent": "#00f0ff",
+      "logo": "electron",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "animal-ai",
+      "badge": "AI · FLASK",
+      "line1": "AI-powered web application built with Flask",
+      "line2": "Python · Flask · Gunicorn · Responsive UI",
+      "language": "Python / HTML",
+      "accent": "#10b981",
+      "logo": "flask",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "thweb",
+      "badge": "PHP · LABS",
+      "line1": "Full-stack PHP web engineering laboratory",
+      "line2": "PHP · Backend Routing · Forms · Lab 01–06",
+      "language": "PHP",
+      "accent": "#818cf8",
+      "logo": "php",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "th-lap-trinh-web",
+      "badge": "WEB · CORE",
+      "line1": "Server-side web programming architecture",
+      "line2": "PHP · HTML5 · Dynamic Server Modules",
+      "language": "PHP",
+      "accent": "#a855f7",
+      "logo": "php",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "bai02-website",
+      "badge": "UI · FRONTEND",
+      "line1": "Responsive frontend website architecture",
+      "line2": "HTML5 · Modern CSS3 · Clean Layout System",
+      "language": "HTML / CSS",
+      "accent": "#f43f5e",
+      "logo": "html5",
+      "stars": 0,
+      "forks": 0
+    },
+    {
+      "name": "ThiCK",
+      "badge": "CAPSTONE",
+      "line1": "Final web engineering capstone repository",
+      "line2": "Git Workflow · Release Integration · Web",
+      "language": "Web Stack",
+      "accent": "#f59e0b",
+      "logo": "git",
+      "stars": 0,
+      "forks": 0
+    }
+  ],
+  "fallback_stats": {
+    "public_repos": 10,
+    "contributions_year": 50,
+    "total_stars": 0,
+    "followers": 0,
+    "total_forks": 0,
+    "languages": [
+      { "name": "HTML", "percent": 34, "color": "#f43f5e" },
+      { "name": "PHP", "percent": 26, "color": "#818cf8" },
+      { "name": "JavaScript", "percent": 18, "color": "#00f0ff" },
+      { "name": "CSS", "percent": 12, "color": "#38bdf8" },
+      { "name": "Python", "percent": 10, "color": "#10b981" }
+    ]
+  }
+}
