@@ -19,6 +19,9 @@ ASSETS = ROOT / 'assets'
 SNAPSHOT = ASSETS / 'profile-snapshot.json'
 USER = 'tmqahihi'
 URL = 'https://github.com/' + USER
+SNAKE_OUTPUT = f'https://raw.githubusercontent.com/{USER}/{USER}/output'
+SNAKE_LIGHT = SNAKE_OUTPUT + '/github-snake.svg'
+SNAKE_DARK = SNAKE_OUTPUT + '/github-snake-dark.svg'
 ROWS = [
     ('APPLICATION SECURITY', ['API security', 'Web testing', 'OWASP'], art.ROSE),
     ('DEFENSIVE OPERATIONS', ['Threat hunting', 'SIEM & logs', 'Linux'], art.CYAN),
@@ -107,9 +110,15 @@ def readme(cfg, items):
     blocks = [picture('header',cfg['display_name']+' (@tmqahihi) · Application security, defensive operations and web automation.'),
               picture('telemetry','Public repository count, yearly contributions, featured projects, followers and primary languages.'),
               picture('featured','Selected projects: '+', '.join(r['name'] for r in items)+'. Project links follow.'),
-              '<p align="center">\n'+badges+'\n</p>', picture('snake','GitHub contribution calendar. Brighter cells indicate more activity.'),
-              f'<p align="center"><a href="{URL}?tab=repositories">All repositories</a> &nbsp;·&nbsp; '
-              f'<a href="{URL}/{USER}/blob/output/github-snake-dark.svg">Animated contribution snake</a></p>']
+              '<p align="center">\n'+badges+'\n</p>',
+              '### Contribution snake\n\n'
+              '<picture>\n'
+              '  <source media="(prefers-reduced-motion: reduce) and (max-width: 650px)" srcset="assets/snake-mobile.svg">\n'
+              '  <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake.svg">\n'
+              f'  <source media="(prefers-color-scheme: dark)" srcset="{SNAKE_DARK}">\n'
+              f'  <img src="{SNAKE_LIGHT}" width="100%" alt="A snake eats the squares on tmqahihi’s GitHub contribution calendar.">\n'
+              '</picture>',
+              f'<p align="center"><a href="{URL}?tab=repositories">All repositories</a></p>']
     return '\n\n'.join(blocks)+'\n'
 
 
@@ -121,6 +130,8 @@ def validate():
     ns = '{http://www.w3.org/2000/svg}'
     doc = (ROOT/'README.md').read_text(encoding='utf-8')
     for ref in re.findall(r'(?:src|srcset)="([^"]+)"', doc):
+        if ref in (SNAKE_LIGHT, SNAKE_DARK):
+            continue
         if not (ROOT/ref).is_file():
             raise ValueError('Broken profile image: '+ref)
     for path in ASSETS.glob('*.svg'):

@@ -48,7 +48,7 @@ def doc(w,h,title,desc,body):
             '<linearGradient id="silver" x2=".8" y2=".8"><stop stop-color="#f4ffff"/><stop offset=".56" stop-color="#dae5f2"/><stop offset="1" stop-color="#83a8c3"/></linearGradient>'
             '<radialGradient id="aura"><stop stop-color="#19cfb5" stop-opacity=".52"/><stop offset=".38" stop-color="#0d8f89" stop-opacity=".35"/><stop offset="1" stop-color="#0a4245" stop-opacity="0"/></radialGradient>'
             '<pattern id="mesh" width="20" height="20" patternUnits="userSpaceOnUse"><path d="M20 0H0V20" fill="none" stroke="#192d35" stroke-width=".45"/><circle cx="1" cy="1" r=".7" fill="#294447"/></pattern>'
-            '<style>.cursor{animation:slide 17s ease-in-out infinite alternate}@keyframes slide{to{transform:translateX(var(--travel))}}.sweep{animation:spin 11s linear infinite}.orbit{animation:spin 39s linear infinite reverse}.beacon{animation:pulse 2.8s ease-in-out infinite}.wave{animation:wave 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.3}}@keyframes wave{to{stroke-dashoffset:-96}}@media(prefers-reduced-motion:reduce){.sweep,.orbit,.beacon,.wave,.cursor{animation:none}}</style></defs>\n'
+            '<style>.sweep{animation:spin 11s linear infinite}.orbit{animation:spin 39s linear infinite reverse}.beacon{animation:pulse 2.8s ease-in-out infinite}.wave{animation:wave 6s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}@keyframes pulse{50%{opacity:.3}}@keyframes wave{to{stroke-dashoffset:-96}}@media(prefers-reduced-motion:reduce){.sweep,.orbit,.beacon,.wave{animation:none}}</style></defs>\n'
             +rect(1,1,w-2,h-2,'url(#bg)','url(#rim)',15)+rect(7,7,w-14,h-14,'none','#14232d',11)+'\n'
             +'\n'.join(body)+'\n</svg>\n')
 
@@ -176,11 +176,4 @@ def calendar(snap,mobile=False):
             if d>end:continue
             level=graph['levels'].get(d.isoformat(),0)
             s.append(rect(round(left+step*i,2),round(top+step*j,2),round(step*.78,2),round(step*.78,2),colors[level],'none',min(2,step*.13)))
-    # A moving cursor sits on its own track, leaving the contribution colors intact.
-    travel=w-2*left-22
-    y=h-17
-    s.append(line(left,y,w-left,y,'#27313c','stroke-dasharray="2 5"'))
-    s.append(f'<g transform="translate({left} {y})"><g class="cursor" style="--travel:{travel}px">'+
-             rect(0,-2,5,4,'#245866','none',1)+rect(6,-2,6,4,'#378e99','none',1)+
-             rect(13,-3,8,6,CYAN,'none',1)+'</g></g>')
     return doc(w,h,'Public GitHub contribution calendar','Activity levels from the public profile of tmqahihi. Dark cells represent no contributions.',s)

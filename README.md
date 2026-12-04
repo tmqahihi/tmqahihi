@@ -22,9 +22,13 @@
   <a href="https://github.com/tmqahihi/ThiCK"><img src="assets/badge-06.svg" height="30" alt="Open ThiCK"></a>
 </p>
 
+### Contribution snake
+
 <picture>
-  <source media="(max-width: 650px)" srcset="assets/snake-mobile.svg">
-  <img src="assets/snake.svg" width="100%" alt="GitHub contribution calendar. Brighter cells indicate more activity.">
+  <source media="(prefers-reduced-motion: reduce) and (max-width: 650px)" srcset="assets/snake-mobile.svg">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/snake.svg">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/tmqahihi/tmqahihi/output/github-snake-dark.svg">
+  <img src="https://raw.githubusercontent.com/tmqahihi/tmqahihi/output/github-snake.svg" width="100%" alt="A snake eats the squares on tmqahihi’s GitHub contribution calendar.">
 </picture>
 
-<p align="center"><a href="https://github.com/tmqahihi?tab=repositories">All repositories</a> &nbsp;·&nbsp; <a href="https://github.com/tmqahihi/tmqahihi/blob/output/github-snake-dark.svg">Animated contribution snake</a></p>
+<p align="center"><a href="https://github.com/tmqahihi?tab=repositories">All repositories</a></p>
